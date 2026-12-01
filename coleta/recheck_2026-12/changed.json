@@ -1,0 +1,272 @@
+[
+ {
+  "url": "https://petropolis.processolegislativo.com.br/areapublica/documento/?Lei/1621",
+  "muns": [
+   "Petrópolis/RJ"
+  ],
+  "len_old": 3674,
+  "len_new": 3741,
+  "sim": 0.0,
+  "key": "6d81a4517307"
+ },
+ {
+  "url": "http://www.legiscidade.recife.pe.gov.br/lei/16833/",
+  "muns": [
+   "Recife/PE"
+  ],
+  "len_old": 5075,
+  "len_new": 5073,
+  "sim": 0.002,
+  "key": "b0d73da1a79c"
+ },
+ {
+  "url": "https://www.jusdiario.com.br/noticia/lei-ordinaria-16017-2026-dispoe-sobre-a-contribuicao-para-custeio",
+  "muns": [
+   "Ponta Grossa/PR"
+  ],
+  "len_old": 10527,
+  "len_new": 10562,
+  "sim": 0.005,
+  "key": "95d4f6d607d9"
+ },
+ {
+  "url": "https://camaraguaruja.sp.gov.br/Noticia/Visualizar/1414",
+  "muns": [
+   "Guarujá/SP"
+  ],
+  "len_old": 4672,
+  "len_new": 4694,
+  "sim": 0.009,
+  "key": "1ea789cb2867"
+ },
+ {
+  "url": "https://sefaz.camacari.ba.gov.br/legislacao/",
+  "muns": [
+   "Camaçari/BA"
+  ],
+  "len_old": 1949,
+  "len_new": 2197,
+  "sim": 0.026,
+  "key": "2888889bed1e"
+ },
+ {
+  "url": "https://limeira.sp.gov.br/secretarias/fazenda/codigo-tributario-municipal",
+  "muns": [
+   "Limeira/SP"
+  ],
+  "len_old": 2718,
+  "len_new": 2712,
+  "sim": 0.031,
+  "key": "93d55e79f6d3"
+ },
+ {
+  "url": "https://www.legisweb.com.br/legislacao/?legislacao=496640",
+  "muns": [
+   "Florianópolis/SC"
+  ],
+  "len_old": 15895,
+  "len_new": 15972,
+  "sim": 0.041,
+  "key": "0956e9996638"
+ },
+ {
+  "url": "https://www.cmdc.rj.gov.br/?p=8691",
+  "muns": [
+   "Duque de Caxias/RJ"
+  ],
+  "len_old": 8498,
+  "len_new": 8711,
+  "sim": 0.044,
+  "key": "de9693122bd2"
+ },
+ {
+  "url": "https://www.aracaju.se.leg.br/institucional/noticias/camara-aprova-projeto-do-poder-executivo-que-institui-a-cosimp-e-traz-alteracoes-para-o-uso-do-recurso",
+  "muns": [
+   "Aracaju/SE"
+  ],
+  "len_old": 19338,
+  "len_new": 19365,
+  "sim": 0.053,
+  "key": "dc365dfbee77"
+ },
+ {
+  "url": "https://canoas.rs.gov.br/servicos/legislacao-tributaria-municipal-2/",
+  "muns": [
+   "Canoas/RS"
+  ],
+  "len_old": 25586,
+  "len_new": 25928,
+  "sim": 0.088,
+  "key": "0eb5e311adfd"
+ },
+ {
+  "url": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/04/08/piracicaba-aumenta-taxa-de-iluminacao-publica-a-partir-de-maio-confira-valores.ghtml",
+  "muns": [
+   "Piracicaba/SP"
+  ],
+  "len_old": 21194,
+  "len_new": 21047,
+  "sim": 0.14,
+  "key": "f0a318b95c2a"
+ },
+ {
+  "url": "https://cbnlondrina.com.br/materias/camara-de-londrina-aprova-nova-cosip-para-iluminacao-e-seguranca-publica",
+  "muns": [
+   "Londrina/PR"
+  ],
+  "len_old": 5107,
+  "len_new": 5250,
+  "sim": 0.156,
+  "key": "6e11b5cb54fb"
+ },
+ {
+  "url": "https://sorocaba.camarasempapel.com.br/legislacao/",
+  "muns": [
+   "Sorocaba/SP"
+  ],
+  "len_old": 8005,
+  "len_new": 8008,
+  "sim": 0.158,
+  "key": "79d95e56ce3d"
+ },
+ {
+  "url": "https://www.varzeagrande.mt.gov.br/",
+  "muns": [
+   "Várzea Grande/MT"
+  ],
+  "len_old": 4252,
+  "len_new": 4419,
+  "sim": 0.201,
+  "key": "dab34962dd21"
+ },
+ {
+  "url": "https://www.meutorrao.com.br/2024/05/taxa-de-iluminacao-publica-em-sao-luis.html",
+  "muns": [
+   "São Luís/MA"
+  ],
+  "len_old": 6814,
+  "len_new": 6830,
+  "sim": 0.232,
+  "key": "bee78cce3c10"
+ },
+ {
+  "url": "https://ribeiraodasneves.mg.gov.br/",
+  "muns": [
+   "Ribeirão das Neves/MG"
+  ],
+  "len_old": 3558,
+  "len_new": 3378,
+  "sim": 0.252,
+  "key": "943f6c3d0f02"
+ },
+ {
+  "url": "https://www.camarajf.mg.gov.br/www/noticias/exibir/13718/Camara-aprova-atualizacao-na-Contribuicao-de-Iluminacao-Publica-e-sistema-de-monitoramento-para-seguranca-Cips.html",
+  "muns": [
+   "Juiz de Fora/MG"
+  ],
+  "len_old": 5612,
+  "len_new": 5612,
+  "sim": 0.259,
+  "key": "89c54ab48969"
+ },
+ {
+  "url": "https://www.blumenau.sc.gov.br/governo/secretaria-de-gestao-financeira/pagina/codigo-tributario-sefaz",
+  "muns": [
+   "Blumenau/SC"
+  ],
+  "len_old": 8317,
+  "len_new": 8319,
+  "sim": 0.316,
+  "key": "b4417f214114"
+ },
+ {
+  "url": "https://petrolina.pe.gov.br/lei-no-3-648-de-12-de-setembro-de-2023/",
+  "muns": [
+   "Petrolina/PE"
+  ],
+  "len_old": 3706,
+  "len_new": 3718,
+  "sim": 0.329,
+  "key": "c8004b76cfc1"
+ },
+ {
+  "url": "https://www.juazeirodonorte.ce.gov.br/leis.php?id=7301",
+  "muns": [
+   "Juazeiro do Norte/CE"
+  ],
+  "len_old": 3283,
+  "len_new": 3170,
+  "sim": 0.416,
+  "key": "8d85cd8a49d6"
+ },
+ {
+  "url": "https://ecoaenergias.com.br/blog/cobranca-cosip-joinville/",
+  "muns": [
+   "Joinville/SC"
+  ],
+  "len_old": 22503,
+  "len_new": 26210,
+  "sim": 0.552,
+  "key": "a88c8a67e7d1"
+ },
+ {
+  "url": "https://folhajf.com.br/o-que-e-a-cobranca-cips-monitoramento-iptu-jf/",
+  "muns": [
+   "Juiz de Fora/MG"
+  ],
+  "len_old": 5523,
+  "len_new": 5618,
+  "sim": 0.561,
+  "key": "e8f4ed9714e8"
+ },
+ {
+  "url": "https://radiopiracicaba.com.br/post/211091/cosip-e-atualizada-e-reduz-valor-da-taxa-de-iluminacao-publica-na-conta-de-energia-em-piracicaba",
+  "muns": [
+   "Piracicaba/SP"
+  ],
+  "len_old": 3277,
+  "len_new": 3369,
+  "sim": 0.637,
+  "key": "ac9555610727"
+ },
+ {
+  "url": "https://www.camaracaxias.rs.gov.br/noticias/index/22791",
+  "muns": [
+   "Caxias do Sul/RS"
+  ],
+  "len_old": 5424,
+  "len_new": 5370,
+  "sim": 0.761,
+  "key": "74e5bff9ba90"
+ },
+ {
+  "url": "https://www.agenciatatu.com.br/noticia/taxa-de-iluminacao-publica-alagoas/",
+  "muns": [
+   "Maceió/AL"
+  ],
+  "len_old": 10421,
+  "len_new": 10421,
+  "sim": 0.877,
+  "key": "5e24e9172585"
+ },
+ {
+  "url": "https://pmvc.ba.gov.br/apos-entender-que-cosip-mu-nao-representa-novo-tributo-camara-aprova-projeto-de-lei-em-primeira-votacao/",
+  "muns": [
+   "Vitória da Conquista/BA"
+  ],
+  "len_old": 6044,
+  "len_new": 6044,
+  "sim": 0.987,
+  "key": "a322be46f8e9"
+ },
+ {
+  "url": "https://leggicomunali.it/codigo-tributario-osasco-sp",
+  "muns": [
+   "Osasco/SP"
+  ],
+  "len_old": 308948,
+  "len_new": 308948,
+  "sim": 1.0,
+  "key": "a031f9c136b5"
+ }
+]

@@ -207,11 +207,11 @@
     "url": "https://www.legisweb.com.br/legislacao/?id=384808",
     "titulo": "LC 675/2017 — Porto Velho/RO (legisweb)",
     "tipo": "agregador_legislacao",
-    "data_coleta": "2026-10-01"
+    "data_coleta": "2026-12-01"
    }
   ],
-  "atualizado_em": "2026-10-01",
-  "proxima_revisao": "2026-10-31",
+  "atualizado_em": "2026-12-01",
+  "proxima_revisao": "2026-12-31",
   "ressalvas": [
    "Valores da LC 675/2017; atualização anual por Resolução SEMFAZ (ex.: Res. 001/2023, IPCA) — exercício corrente não confirmado"
   ],
@@ -311,13 +311,14 @@
     "data_coleta": "2026-10-01"
    }
   ],
-  "atualizado_em": "2026-10-01",
-  "proxima_revisao": "2026-10-31",
+  "atualizado_em": "2026-12-01",
+  "proxima_revisao": "2026-12-31",
   "ressalvas": [
    "CTM de 2003 — não confirmada vigência integral; percentuais sobre base de rateio (custo individualizado), não sobre TIP/TEIP"
   ],
   "pendencias": [
-   "Conferir alterações ao CTM desde 2003"
+   "Conferir alterações ao CTM desde 2003",
+   "Fonte inacessível na re-checagem de 2026-12-01 (HTTP ERR) — valores anteriores mantidos: https://portalcgm.riobranco.ac.gov.br/portal/wp-content/uploads/2013/10/LEI-1508-DE-08.12.2003-Codigo-Tributario-Municipal.pdf"
   ],
   "isencoes": [
    {
@@ -563,13 +564,13 @@
     "url": "https://www.legisweb.com.br/legislacao/?id=469601",
     "titulo": "Decreto 6.036/2024 - Manaus (Anexo)",
     "tipo": "agregador_legislacao",
-    "data_coleta": "2026-10-01"
+    "data_coleta": "2026-12-01"
    }
   ],
   "ressalvas": [],
   "pendencias": [],
-  "atualizado_em": "2026-10-01",
-  "proxima_revisao": "2026-10-31",
+  "atualizado_em": "2026-12-01",
+  "proxima_revisao": "2026-12-31",
   "observacoes": "Valores do exercício 2025; procurar decreto equivalente de nov/2025 para 2026",
   "descricao": null
  },
@@ -603,15 +604,15 @@
     "url": "https://www.legisweb.com.br/legislacao/?id=241729",
     "titulo": "LC 2/2011 — Boa Vista/RR (legisweb)",
     "tipo": "agregador_legislacao",
-    "data_coleta": "2026-10-01"
+    "data_coleta": "2026-12-01"
    }
   ],
   "ressalvas": [],
   "pendencias": [
    "Localizar a tabela de alíquotas/faixas de consumo da CIP (o art. 177-A define apenas o fato gerador, sem tabela)"
   ],
-  "atualizado_em": "2026-10-01",
-  "proxima_revisao": "2026-10-31",
+  "atualizado_em": "2026-12-01",
+  "proxima_revisao": "2026-12-31",
   "observacoes": "Rodada 2: confirmado que a LC 2/2011 e o art. 177-A definem somente hipótese de incidência; a tabela de alíquotas segue não localizada em fontes abertas.",
   "descricao": null
  },
@@ -622,8 +623,8 @@
   "slug": "ananindeua",
   "status": "parcial",
   "mecanismo": "desconhecido",
-  "atualizado_em": "2026-10-01",
-  "proxima_revisao": "2026-10-31",
+  "atualizado_em": "2026-12-01",
+  "proxima_revisao": "2026-12-31",
   "distribuidoras": [
    "EQUATORIAL PA"
   ],
@@ -646,7 +647,7 @@
     "url": "https://www.ananindeua.pa.gov.br/midias/legislacao/719_lei_complementar_n._3.137_06_de_abril_de_2021.pdf",
     "titulo": "LC 3.137/2021 — Ananindeua/PA (portal oficial)",
     "tipo": "fonte_oficial",
-    "data_coleta": "2026-10-01"
+    "data_coleta": "2026-12-01"
    }
   ],
   "pendencias": [
@@ -684,11 +685,11 @@
     "url": "https://www.legisweb.com.br/legislacao/?legislacao=471271",
     "titulo": "Lei nº 10.113/2024 - Belém (COSIP)",
     "tipo": "agregador_legislacao",
-    "data_coleta": "2026-10-01"
+    "data_coleta": "2026-12-01"
    }
   ],
-  "atualizado_em": "2026-10-01",
-  "proxima_revisao": "2026-10-31",
+  "atualizado_em": "2026-12-01",
+  "proxima_revisao": "2026-12-31",
   "ressalvas": [
    "Base de cálculo = valor da Tarifa de Iluminação Pública (TIP), modalidade convencional, subclasse B4a (art. 5º, I); alíquota aplicada por classe e faixa do Anexo Único (não publicado no agregador).",
    "Mecanismo inferido como % sobre a tarifa B4a a partir do texto da lei."
@@ -731,15 +732,15 @@
     "url": "https://transparencia.santarem.pa.gov.br/",
     "titulo": "Santarém/PA — transparência (receita/despesa CIP)",
     "tipo": "fonte_oficial",
-    "data_coleta": "2026-10-01"
+    "data_coleta": "2026-12-01"
    }
   ],
   "ressalvas": [],
   "pendencias": [
    "Localizar lei/tabela da CIP — só há dados de arrecadação"
   ],
-  "atualizado_em": "2026-10-01",
-  "proxima_revisao": "2026-10-31",
+  "atualizado_em": "2026-12-01",
+  "proxima_revisao": "2026-12-31",
   "observacoes": "",
   "descricao": null
  },
@@ -1006,11 +1007,11 @@
     "url": "https://lefisc.com.br/regulamentos/stmMacapa/anexoX.asp",
     "titulo": "Anexo X da LC 116/2017 — Macapá/AP (lefisc)",
     "tipo": "agregador_legislacao",
-    "data_coleta": "2026-10-01"
+    "data_coleta": "2026-12-01"
    }
   ],
-  "atualizado_em": "2026-10-01",
-  "proxima_revisao": "2026-10-31",
+  "atualizado_em": "2026-12-01",
+  "proxima_revisao": "2026-12-31",
   "ressalvas": [
    "Possível alteração pela LC 212/2026 (legisweb id=493490) — conferir vigência"
   ],
@@ -1237,13 +1238,14 @@
     "data_coleta": "2026-10-01"
    }
   ],
-  "atualizado_em": "2026-10-01",
-  "proxima_revisao": "2026-10-31",
+  "atualizado_em": "2026-12-01",
+  "proxima_revisao": "2026-12-31",
   "ressalvas": [
    "URL do PDF montada no padrão do portal (leis seguem legislativo.palmas.to.gov.br/media/leis/...) — conferir nome exato do arquivo"
   ],
   "pendencias": [
-   "Confirmar URL exata do PDF da LC 102/2005"
+   "Confirmar URL exata do PDF da LC 102/2005",
+   "Fonte inacessível na re-checagem de 2026-12-01 (HTTP 404) — valores anteriores mantidos: https://legislativo.palmas.to.gov.br/media/leis/lei-complementar-102-2005.pdf"
   ],
   "isencoes": [
    {
@@ -1263,8 +1265,8 @@
   "slug": "sao-luis",
   "status": "parcial",
   "mecanismo": "desconhecido",
-  "atualizado_em": "2026-10-01",
-  "proxima_revisao": "2026-10-31",
+  "atualizado_em": "2026-12-01",
+  "proxima_revisao": "2026-12-31",
   "distribuidoras": [
    "EQUATORIAL MA"
   ],
@@ -1287,19 +1289,19 @@
     "url": "https://www.legisweb.com.br/legislacao/?legislacao=357666",
     "titulo": "Lei nº 6.289/2017 - CTM São Luís",
     "tipo": "agregador_legislacao",
-    "data_coleta": "2026-10-01"
+    "data_coleta": "2026-12-01"
    },
    {
     "url": "https://www.legisweb.com.br/legislacao/?legislacao=179235",
     "titulo": "Lei nº 4.135/2002 - São Luís (revogada)",
     "tipo": "agregador_legislacao",
-    "data_coleta": "2026-10-01"
+    "data_coleta": "2026-12-01"
    },
    {
     "url": "https://www.meutorrao.com.br/2024/05/taxa-de-iluminacao-publica-em-sao-luis.html",
     "titulo": "Meu Torrão — taxa de iluminação pública em São Luís (arrecadação)",
     "tipo": "noticia",
-    "data_coleta": "2026-10-01"
+    "data_coleta": "2026-12-01"
    }
   ],
   "pendencias": [
@@ -1347,17 +1349,17 @@
     "url": "https://www.legisweb.com.br/legislacao/?legislacao=354592",
     "titulo": "LC 5.139/2017 - Teresina (COSIP)",
     "tipo": "agregador_legislacao",
-    "data_coleta": "2026-10-01"
+    "data_coleta": "2026-12-01"
    },
    {
     "url": "https://www.legisweb.com.br/legislacao/?legislacao=488579",
     "titulo": "LC 6.313/2025 - Teresina",
     "tipo": "agregador_legislacao",
-    "data_coleta": "2026-10-01"
+    "data_coleta": "2026-12-01"
    }
   ],
-  "atualizado_em": "2026-10-01",
-  "proxima_revisao": "2026-10-31",
+  "atualizado_em": "2026-12-01",
+  "proxima_revisao": "2026-12-31",
   "ressalvas": [],
   "pendencias": [
    "Rodada 2: LC 5.139/2017 traz alíquota de 12% e isenções (art. 308 CTM); confirmar a base de cálculo (art. 309) para classificar o mecanismo"
@@ -1633,7 +1635,7 @@
     "url": "https://mpce.mp.br/wp-content/uploads/2019/09/CodigoTributario-Caucaia-2009.pdf",
     "titulo": "CTM de Caucaia — LC 02/2009 consolidada (MPCE, PDF)",
     "tipo": "fonte_oficial",
-    "data_coleta": "2026-10-01"
+    "data_coleta": "2026-12-01"
    },
    {
     "url": "https://leis.org/municipais/ce/caucaia/",
@@ -1647,10 +1649,11 @@
    "A LC 156/2025 alterou o CTM de Caucaia; não foi possível confirmar se modificou alíquotas ou a isenção (notícia citava isenção até 150 kWh em 2025)."
   ],
   "pendencias": [
-   "Confirmar alterações de alíquotas/isenção introduzidas pela LC 156/2025"
+   "Confirmar alterações de alíquotas/isenção introduzidas pela LC 156/2025",
+   "Fonte inacessível na re-checagem de 2026-12-01 (HTTP 403) — valores anteriores mantidos: https://leis.org/municipais/ce/caucaia/"
   ],
-  "atualizado_em": "2026-10-01",
-  "proxima_revisao": "2026-10-31",
+  "atualizado_em": "2026-12-01",
+  "proxima_revisao": "2026-12-31",
   "observacoes": "Valores = alíquota (%) aplicada sobre a Tarifa de Iluminação Pública homologada pela ANEEL, por faixa de consumo.",
   "descricao": null
  },
@@ -1881,13 +1884,13 @@
     "url": "https://sefin.fortaleza.ce.gov.br/Canal/16/Generico/1201/Ler",
     "titulo": "Sefin Fortaleza - CIP",
     "tipo": "fonte_oficial",
-    "data_coleta": "2026-10-01"
+    "data_coleta": "2026-12-01"
    }
   ],
   "ressalvas": [],
   "pendencias": [],
-  "atualizado_em": "2026-10-01",
-  "proxima_revisao": "2026-10-31",
+  "atualizado_em": "2026-12-01",
+  "proxima_revisao": "2026-12-31",
   "observacoes": "Isenção: residencial monofásico ≤80 kWh. Fonte oficial da prefeitura",
   "descricao": null
  },
@@ -1898,8 +1901,8 @@
   "slug": "juazeiro-do-norte",
   "status": "parcial",
   "mecanismo": "outro",
-  "atualizado_em": "2026-10-01",
-  "proxima_revisao": "2026-10-31",
+  "atualizado_em": "2026-12-01",
+  "proxima_revisao": "2026-12-31",
   "distribuidoras": [
    "ENEL CE"
   ],
@@ -1936,11 +1939,12 @@
     "url": "https://www.juazeirodonorte.ce.gov.br/leis.php?id=7301",
     "titulo": "Lei 5.277/2022 — isenção CIP (Juazeiro do Norte/CE)",
     "tipo": "fonte_oficial",
-    "data_coleta": "2026-10-01"
+    "data_coleta": "2026-12-01"
    }
   ],
   "pendencias": [
-   "Obter Anexo I (tabela de % sobre a tarifa B4b) — ausente no PDF acessado"
+   "Obter Anexo I (tabela de % sobre a tarifa B4b) — ausente no PDF acessado",
+   "Fonte inacessível na re-checagem de 2026-12-01 (HTTP 403) — valores anteriores mantidos: https://juazeiro1.websiteseguro.com/site/midia/9158/"
   ],
   "ressalvas": [
    "Mecanismo apurado como % sobre a tarifa B4b (R$/MWh), mas sem a tabela numérica não é possível classificá-lo como TEIP/módulo."
@@ -2019,13 +2023,13 @@
     "url": "https://www.legisweb.com.br/legislacao/?legislacao=334932",
     "titulo": "LC 47/2002 - Natal (COSIP)",
     "tipo": "agregador_legislacao",
-    "data_coleta": "2026-10-01"
+    "data_coleta": "2026-12-01"
    },
    {
     "url": "https://www.legisweb.com.br/legislacao/?legislacao=453750",
     "titulo": "LC 238/2023 - Natal",
     "tipo": "agregador_legislacao",
-    "data_coleta": "2026-10-01"
+    "data_coleta": "2026-12-01"
    }
   ],
   "ressalvas": [
@@ -2034,8 +2038,8 @@
   "pendencias": [
    "Verificar reajustes anuais da COSIP de Natal posteriores a 2002"
   ],
-  "atualizado_em": "2026-10-01",
-  "proxima_revisao": "2026-10-31",
+  "atualizado_em": "2026-12-01",
+  "proxima_revisao": "2026-12-31",
   "observacoes": "",
   "descricao": null
  },
@@ -2065,11 +2069,11 @@
     "url": "https://campinagrande.pb.gov.br/wp-content/uploads/2022/01/Lei_Complementar_TAXA_NOVO_CDIGO_TRIBUTRIO.pdf",
     "titulo": "Código Tributário de Campina Grande/PB (Semanário Oficial)",
     "tipo": "fonte_oficial",
-    "data_coleta": "2026-10-01"
+    "data_coleta": "2026-12-01"
    }
   ],
-  "atualizado_em": "2026-10-01",
-  "proxima_revisao": "2026-10-31",
+  "atualizado_em": "2026-12-01",
+  "proxima_revisao": "2026-12-31",
   "ressalvas": [],
   "pendencias": [
    "CTM apenas classifica a COSIP entre as contribuições — localizar a lei específica com a tabela de alíquotas por faixa"
@@ -2198,13 +2202,13 @@
     "url": "https://www.normasbrasil.com.br/norma/lei-complementar-31-2002-joao-pessoa-pb_174628.html",
     "titulo": "LC 31/2002 — João Pessoa (COSIP, texto integral)",
     "tipo": "agregador_legislacao",
-    "data_coleta": "2026-10-01"
+    "data_coleta": "2026-12-01"
    },
    {
     "url": "https://www.legisweb.com.br/legislacao/?legislacao=175239",
     "titulo": "LC 31/2002 - João Pessoa (COSIP)",
     "tipo": "agregador_legislacao",
-    "data_coleta": "2026-10-01"
+    "data_coleta": "2026-12-01"
    }
   ],
   "ressalvas": [
@@ -2214,8 +2218,8 @@
   "pendencias": [
    "Confirmar existência de tabela de faixas por kWh (o Anexo I localizado lista alíquota única por classe)"
   ],
-  "atualizado_em": "2026-10-01",
-  "proxima_revisao": "2026-10-31",
+  "atualizado_em": "2026-12-01",
+  "proxima_revisao": "2026-12-31",
   "observacoes": "COSIP = alíquota (%) por classe de consumidor. Imóveis não edificados pagam valor fixo médio residencial do bairro.",
   "descricao": null
  },
@@ -2311,11 +2315,11 @@
     "url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2009/2813/014.pdf",
     "titulo": "CTM LC 015/2009 — Caruaru/PE (SAPL)",
     "tipo": "fonte_oficial",
-    "data_coleta": "2026-10-01"
+    "data_coleta": "2026-12-01"
    }
   ],
-  "atualizado_em": "2026-10-01",
-  "proxima_revisao": "2026-10-31",
+  "atualizado_em": "2026-12-01",
+  "proxima_revisao": "2026-12-31",
   "ressalvas": [
    "Há 2 regimes no texto (rateio e %); Anexo XVII (base 1000 kWh B4A) não consta no PDF acessado"
   ],
@@ -2347,8 +2351,8 @@
   "slug": "jaboatao-dos-guararapes",
   "status": "completo",
   "mecanismo": "valor_fixo",
-  "atualizado_em": "2026-10-01",
-  "proxima_revisao": "2026-10-31",
+  "atualizado_em": "2026-12-01",
+  "proxima_revisao": "2026-12-31",
   "distribuidoras": [
    "Neoenergia PE"
   ],
@@ -2539,13 +2543,13 @@
     "url": "https://emlume.com.br/wp-content/uploads/2022/02/LEI-188-2002-CIP.pdf",
     "titulo": "Lei 188/2002 — CIP Jaboatão dos Guararapes/PE (EMLUME)",
     "tipo": "fonte_oficial",
-    "data_coleta": "2026-10-01"
+    "data_coleta": "2026-12-01"
    },
    {
     "url": "https://emlume.com.br/wp-content/uploads/2023/12/DOM_LEI_N_1582.pdf",
     "titulo": "Lei 1.582/2023 (altera o art. 1º da Lei 188/2002) — DOM",
     "tipo": "fonte_oficial",
-    "data_coleta": "2026-10-01"
+    "data_coleta": "2026-12-01"
    }
   ],
   "pendencias": [],
@@ -2580,11 +2584,11 @@
     "url": "https://www.olinda.pe.leg.br/institucional/projeto-de-lei/projetos-de-lei-2022/pl-129-2022-autor-poder-executivo.pdf",
     "titulo": "PL 129/2022 — Olinda/PE (Câmara)",
     "tipo": "fonte_oficial",
-    "data_coleta": "2026-10-01"
+    "data_coleta": "2026-12-01"
    }
   ],
-  "atualizado_em": "2026-10-01",
-  "proxima_revisao": "2026-10-31",
+  "atualizado_em": "2026-12-01",
+  "proxima_revisao": "2026-12-31",
   "ressalvas": [],
   "pendencias": [
    "Rodada 2: PL 129/2022 não confirmado como sancionado; lei vigente e tabela de alíquotas não localizadas"
@@ -2616,10 +2620,11 @@
   ],
   "ressalvas": [],
   "pendencias": [
-   "Lei 5.475/2025 existe mas o PDF é digitalizado sem texto extraível — fazer OCR"
+   "Lei 5.475/2025 existe mas o PDF é digitalizado sem texto extraível — fazer OCR",
+   "Fonte inacessível na re-checagem de 2026-12-01 (HTTP 403) — valores anteriores mantidos: https://transparencia.paulista.pe.leg.br/uploads/5311/2/atos-oficiais/2025/leis/1772477016_54752025.pdf"
   ],
-  "atualizado_em": "2026-10-01",
-  "proxima_revisao": "2026-10-31",
+  "atualizado_em": "2026-12-01",
+  "proxima_revisao": "2026-12-31",
   "observacoes": "",
   "descricao": null
  },
@@ -2630,8 +2635,8 @@
   "slug": "petrolina",
   "status": "parcial",
   "mecanismo": "desconhecido",
-  "atualizado_em": "2026-10-01",
-  "proxima_revisao": "2026-10-31",
+  "atualizado_em": "2026-12-01",
+  "proxima_revisao": "2026-12-31",
   "distribuidoras": [
    "Neoenergia PE"
   ],
@@ -2654,7 +2659,7 @@
     "url": "https://petrolina.pe.gov.br/lei-no-3-648-de-12-de-setembro-de-2023/",
     "titulo": "Lei 3.648/2023 — Petrolina/PE (portal oficial)",
     "tipo": "fonte_oficial",
-    "data_coleta": "2026-10-01"
+    "data_coleta": "2026-12-01"
    },
    {
     "url": "https://leis.org/municipais/pe/petrolina/lei/lei-ordinaria/2019/3189/lei-ordinaria-n-3189-2019-altera-e-acrescenta-dispositivos-a-lei-municipal-n-1609-de-21-de-dezembro-de-2004-que-institui-a-contribuicao-para-custeio-dos-servicos-de-iluminacao",
@@ -2665,7 +2670,8 @@
   ],
   "pendencias": [
    "Localizar tabela de alíquotas da CIP (texto integral da Lei 3.648/2023 não trouxe a tabela)",
-   "leis.org retornou 403 — tentar via portal/SAPL da Câmara"
+   "leis.org retornou 403 — tentar via portal/SAPL da Câmara",
+   "Fonte inacessível na re-checagem de 2026-12-01 (HTTP 403) — valores anteriores mantidos: https://leis.org/municipais/pe/petrolina/lei/lei-ordinaria/2019/3189/lei-ordinaria-n-3189-2019-altera-e-acrescenta-dispositivos-a-lei-municipal-n-1609-de-21-de-dezembro-de-2004-que-institui-a-contribuicao-para-custeio-dos-servicos-de-iluminacao"
   ],
   "ressalvas": [],
   "observacoes": "",
@@ -2848,17 +2854,17 @@
     "url": "http://www.legiscidade.recife.pe.gov.br/lei/16833/",
     "titulo": "Lei 16.833/2002 — Recife/PE (legiscidade oficial)",
     "tipo": "fonte_oficial",
-    "data_coleta": "2026-10-01"
+    "data_coleta": "2026-12-01"
    },
    {
     "url": "https://www.legisweb.com.br/legislacao/?id=383445",
     "titulo": "Portaria SEFIN 23/2019 - Recife",
     "tipo": "agregador_legislacao",
-    "data_coleta": "2026-10-01"
+    "data_coleta": "2026-12-01"
    }
   ],
-  "atualizado_em": "2026-10-01",
-  "proxima_revisao": "2026-10-31",
+  "atualizado_em": "2026-12-01",
+  "proxima_revisao": "2026-12-31",
   "ressalvas": [
    "Valores fixados pela Lei 16.833/2002 (não atualizados na base consultada) — conferir reajustes posteriores."
   ],
@@ -3534,19 +3540,19 @@
     "url": "https://www.agenciatatu.com.br/wp-content/uploads/LEI-No.-6.685-de-2017-Institui-a-COSIP.pdf",
     "titulo": "Lei 6.685/2017 (CTM de Maceió) — DOM, com Anexo XIII (CIP)",
     "tipo": "fonte_oficial",
-    "data_coleta": "2026-10-01"
+    "data_coleta": "2026-12-01"
    },
    {
     "url": "https://www.legisweb.com.br/legislacao/?id=263846",
     "titulo": "Lei 6.293/2013 — Maceió (revogada pela 6.685/2017)",
     "tipo": "agregador_legislacao",
-    "data_coleta": "2026-10-01"
+    "data_coleta": "2026-12-01"
    },
    {
     "url": "https://www.agenciatatu.com.br/noticia/taxa-de-iluminacao-publica-alagoas/",
     "titulo": "Agência Tatu - taxa de iluminação pública em Alagoas",
     "tipo": "noticia",
-    "data_coleta": "2026-10-01"
+    "data_coleta": "2026-12-01"
    }
   ],
   "ressalvas": [
@@ -3557,8 +3563,8 @@
   "pendencias": [
    "Confirmar valor da faixa 501-600 kWh (OCR: 295,007 vs 295,997)"
   ],
-  "atualizado_em": "2026-10-01",
-  "proxima_revisao": "2026-10-31",
+  "atualizado_em": "2026-12-01",
+  "proxima_revisao": "2026-12-31",
   "observacoes": "CIP (COSIP) = fator da Tabela 2 x Tarifa de Iluminação Pública, por classe e faixa de consumo.",
   "descricao": null
  },
@@ -3569,8 +3575,8 @@
   "slug": "aracaju",
   "status": "parcial",
   "mecanismo": "desconhecido",
-  "atualizado_em": "2026-10-01",
-  "proxima_revisao": "2026-10-31",
+  "atualizado_em": "2026-12-01",
+  "proxima_revisao": "2026-12-31",
   "distribuidoras": [
    "ESE"
   ],
@@ -3598,7 +3604,7 @@
     "url": "https://www.aracaju.se.leg.br/institucional/noticias/camara-aprova-projeto-do-poder-executivo-que-institui-a-cosimp-e-traz-alteracoes-para-o-uso-do-recurso",
     "titulo": "Câmara de Aracaju - nova COMSIP",
     "tipo": "fonte_oficial",
-    "data_coleta": "2026-10-01"
+    "data_coleta": "2026-12-01"
    },
    {
     "url": "https://leis.org/municipais/se/aracaju/lei/lei-ordinaria/2025/6295/lei-ordinaria-n-6295-2025-institui-a-contribuicao-para-o-custeio-dos-servicos-de-iluminacao-publica-do-municipio-de-aracaju-e-da-outras-providencias",
@@ -3610,11 +3616,12 @@
     "url": "https://www.legisweb.com.br/legislacao/?legislacao=172096",
     "titulo": "LC 2/1991 - Aracaju (tabela antiga)",
     "tipo": "agregador_legislacao",
-    "data_coleta": "2026-10-01"
+    "data_coleta": "2026-12-01"
    }
   ],
   "pendencias": [
-   "Tabela de faixas e valores da COMSIP (Lei 6.295/2025)"
+   "Tabela de faixas e valores da COMSIP (Lei 6.295/2025)",
+   "Fonte inacessível na re-checagem de 2026-12-01 (HTTP 403) — valores anteriores mantidos: https://leis.org/municipais/se/aracaju/lei/lei-ordinaria/2025/6295/lei-ordinaria-n-6295-2025-institui-a-contribuicao-para-o-custeio-dos-servicos-de-iluminacao-publica-do-municipio-de-aracaju-e-da-outras-providencias"
   ],
   "ressalvas": [
    "Lei 6.295/2025 localizada (número confirmado), mas texto integral inacessível (403) — tabela pendente."
@@ -3648,11 +3655,11 @@
     "url": "https://sefaz.camacari.ba.gov.br/legislacao/",
     "titulo": "Sefaz Camaçari/BA — legislação",
     "tipo": "fonte_oficial",
-    "data_coleta": "2026-10-01"
+    "data_coleta": "2026-12-01"
    }
   ],
-  "atualizado_em": "2026-10-01",
-  "proxima_revisao": "2026-10-31",
+  "atualizado_em": "2026-12-01",
+  "proxima_revisao": "2026-12-31",
   "ressalvas": [],
   "pendencias": [
    "Rodada 2: baixado o PDF oficial da Lei 1.366/2014 (DO) — o Anexo I da tabela não é legível no PDF; página COSIP da SEFAZ sem conteúdo"
@@ -3677,8 +3684,8 @@
   "fontes": [],
   "ressalvas": [],
   "pendencias": [],
-  "atualizado_em": "2026-10-01",
-  "proxima_revisao": "2026-10-31",
+  "atualizado_em": "2026-12-01",
+  "proxima_revisao": "2026-12-31",
   "observacoes": "",
   "descricao": null
  },
@@ -3920,15 +3927,15 @@
     "url": "https://www.legisweb.com.br/legislacao/?id=472683",
     "titulo": "Decreto 39.755/2025 - Salvador (Anexo Único)",
     "tipo": "agregador_legislacao",
-    "data_coleta": "2026-10-01"
+    "data_coleta": "2026-12-01"
    }
   ],
   "ressalvas": [
    "Ressalva: layout com células mescladas na extração — faixas 31-60 residencial precisam de confirmação na fonte antes de publicar"
   ],
   "pendencias": [],
-  "atualizado_em": "2026-10-01",
-  "proxima_revisao": "2026-10-31",
+  "atualizado_em": "2026-12-01",
+  "proxima_revisao": "2026-12-31",
   "observacoes": "Ressalva: layout com células mescladas na extração — faixas 31-60 residencial precisam de confirmação na fonte antes de publicar",
   "descricao": null
  },
@@ -3939,8 +3946,8 @@
   "slug": "vitoria-da-conquista",
   "status": "parcial",
   "mecanismo": "desconhecido",
-  "atualizado_em": "2026-10-01",
-  "proxima_revisao": "2026-10-31",
+  "atualizado_em": "2026-12-01",
+  "proxima_revisao": "2026-12-31",
   "distribuidoras": [
    "COELBA"
   ],
@@ -3963,7 +3970,7 @@
     "url": "https://pmvc.ba.gov.br/apos-entender-que-cosip-mu-nao-representa-novo-tributo-camara-aprova-projeto-de-lei-em-primeira-votacao/",
     "titulo": "Prefeitura de VdC — COSIP-MU (BA)",
     "tipo": "noticia",
-    "data_coleta": "2026-10-01"
+    "data_coleta": "2026-12-01"
    },
    {
     "url": "https://leis.org/municipais/ba/vitoria-da-conquista/lei/lei-ordinaria/2025/3090/lei-ordinaria-n-3090-2025-altera-a-lei-complementar-n-2-039-2016",
@@ -3974,7 +3981,8 @@
   ],
   "pendencias": [
    "Localizar lei final com tabelas",
-   "leis.org 403 — tentar Câmara/SAPL"
+   "leis.org 403 — tentar Câmara/SAPL",
+   "Fonte inacessível na re-checagem de 2026-12-01 (HTTP 403) — valores anteriores mantidos: https://leis.org/municipais/ba/vitoria-da-conquista/lei/lei-ordinaria/2025/3090/lei-ordinaria-n-3090-2025-altera-a-lei-complementar-n-2-039-2016"
   ],
   "ressalvas": [],
   "observacoes": "",
@@ -3996,8 +4004,8 @@
   "tabelas": null,
   "base_legal": [],
   "fontes": [],
-  "atualizado_em": "2026-10-01",
-  "proxima_revisao": "2026-10-31",
+  "atualizado_em": "2026-12-01",
+  "proxima_revisao": "2026-12-31",
   "ressalvas": [],
   "pendencias": [
    "Rodada 2: nova coleta sem tabela/lei localizada"
@@ -4288,7 +4296,7 @@
     "url": "https://www.mpmg.mp.br/data/files/47/20/CF/19/E36FF91021C3EDF9B9A8F9C2/Betim%20-%20MPe%20n.%2034.16.0024.0367276.2026.92%20-%20Lei%20Municipal%20n.%208.021-2025%20-%20COSIP.pdf",
     "titulo": "MPMG — Lei 8.021/2025 (COSISP) de Betim, íntegra com Anexos I a III",
     "tipo": "fonte_oficial",
-    "data_coleta": "2026-10-01"
+    "data_coleta": "2026-12-01"
    }
   ],
   "ressalvas": [
@@ -4298,8 +4306,8 @@
   "pendencias": [
    "Acompanhar audiência autocompositiva MPMG sobre a constitucionalidade parcial (2026)"
   ],
-  "atualizado_em": "2026-10-01",
-  "proxima_revisao": "2026-10-31",
+  "atualizado_em": "2026-12-01",
+  "proxima_revisao": "2026-12-31",
   "observacoes": "COSISP = Fator de Contribuição (K) x tarifa B4a (R$/MWh). Imóveis não edificados: 12 x K fixo de 0,0400 x tarifa de janeiro (art. 4º).",
   "descricao": null
  },
@@ -4310,8 +4318,8 @@
   "slug": "contagem",
   "status": "nao_encontrado",
   "mecanismo": "desconhecido",
-  "atualizado_em": "2026-10-01",
-  "proxima_revisao": "2026-10-31",
+  "atualizado_em": "2026-12-01",
+  "proxima_revisao": "2026-12-31",
   "distribuidoras": [
    "CEMIG-D"
   ],
@@ -4348,17 +4356,17 @@
     "url": "https://www.camarajf.mg.gov.br/www/noticias/exibir/13718/Camara-aprova-atualizacao-na-Contribuicao-de-Iluminacao-Publica-e-sistema-de-monitoramento-para-seguranca-Cips.html",
     "titulo": "Câmara de Juiz de Fora - atualização da Cips",
     "tipo": "fonte_oficial",
-    "data_coleta": "2026-10-01"
+    "data_coleta": "2026-12-01"
    },
    {
     "url": "https://folhajf.com.br/o-que-e-a-cobranca-cips-monitoramento-iptu-jf/",
     "titulo": "Folha JF — cobrança CIPS no IPTU 2026 (notícia)",
     "tipo": "noticia",
-    "data_coleta": "2026-10-01"
+    "data_coleta": "2026-12-01"
    }
   ],
-  "atualizado_em": "2026-10-01",
-  "proxima_revisao": "2026-10-31",
+  "atualizado_em": "2026-12-01",
+  "proxima_revisao": "2026-12-31",
   "ressalvas": [],
   "pendencias": [
    "Número da lei de 2024 e tabela de faixas da CIPS"
@@ -4385,8 +4393,8 @@
   "pendencias": [
    "Nova coleta — busca por portal da prefeitura/SAPL"
   ],
-  "atualizado_em": "2026-10-01",
-  "proxima_revisao": "2026-10-31",
+  "atualizado_em": "2026-12-01",
+  "proxima_revisao": "2026-12-31",
   "observacoes": "",
   "descricao": null
  },
@@ -4397,8 +4405,8 @@
   "slug": "ribeirao-das-neves",
   "status": "parcial",
   "mecanismo": "outro",
-  "atualizado_em": "2026-10-01",
-  "proxima_revisao": "2026-10-31",
+  "atualizado_em": "2026-12-01",
+  "proxima_revisao": "2026-12-31",
   "distribuidoras": [
    "CEMIG-D"
   ],
@@ -4427,12 +4435,13 @@
     "url": "https://ribeiraodasneves.mg.gov.br/",
     "titulo": "Portal oficial — Ribeirão das Neves/MG",
     "tipo": "fonte_oficial",
-    "data_coleta": "2026-10-01"
+    "data_coleta": "2026-12-01"
    }
   ],
   "pendencias": [
    "Obter texto do Decreto 243/2023 (portal 403)",
-   "Valor por metro linear e tabela de faixas da CIP"
+   "Valor por metro linear e tabela de faixas da CIP",
+   "Fonte inacessível na re-checagem de 2026-12-01 (HTTP 403) — valores anteriores mantidos: https://leismunicipais.com.br/a/mg/r/ribeirao-das-neves/decreto/2023/25/243/decreto-n-243-2023-estabelece-o-valor-por-metro-linear"
   ],
   "ressalvas": [
    "Mecanismo apurado como valor por metro linear (indício de fachada/testada) — confirmar."
@@ -4692,17 +4701,17 @@
     "url": "https://servico.uberaba.mg.gov.br/tributos/leis_dec/LEI10710.pdf",
     "titulo": "Lei 10.710 — Uberaba/MG (PDF oficial)",
     "tipo": "fonte_oficial",
-    "data_coleta": "2026-10-01"
+    "data_coleta": "2026-12-01"
    },
    {
     "url": "https://dosp.com.br/exibe_do.php?i=Mjc4ODIw",
     "titulo": "Porta-Voz Uberaba nº 2104 — Decreto 2.784/2022 (COSIP)",
     "tipo": "fonte_oficial",
-    "data_coleta": "2026-10-01"
+    "data_coleta": "2026-12-01"
    }
   ],
-  "atualizado_em": "2026-10-01",
-  "proxima_revisao": "2026-10-31",
+  "atualizado_em": "2026-12-01",
+  "proxima_revisao": "2026-12-31",
   "ressalvas": [
    "Índices fixados pelo Decreto 2.784/2022 (efeitos desde set/2022); o valor final em R$ varia conforme a Tarifa de Iluminação Pública B4a vigente (reajustada pela ANEEL).",
    "Percentuais convertidos do índice do decreto (ex.: 0,02009 → 2,009%)."
@@ -4739,15 +4748,15 @@
     "url": "https://www.camarauberlandia.mg.gov.br/imprensa/noticias/2025/projeto-de-lei-que-estabelece-cobranca-do-servico-de-iluminacao-publica-de-imoveis-nao-edificados-lotes-vagos-e-aprovado-em-dois-turnos",
     "titulo": "Câmara de Uberlândia - cobrança de COSIP de lotes vagos",
     "tipo": "noticia",
-    "data_coleta": "2026-10-01"
+    "data_coleta": "2026-12-01"
    }
   ],
   "ressalvas": [],
   "pendencias": [
    "Lei e tabela de COSIP para imóveis edificados de Uberlândia"
   ],
-  "atualizado_em": "2026-10-01",
-  "proxima_revisao": "2026-10-31",
+  "atualizado_em": "2026-12-01",
+  "proxima_revisao": "2026-12-31",
   "observacoes": "",
   "descricao": null
  },
@@ -4758,8 +4767,8 @@
   "slug": "cariacica",
   "status": "parcial",
   "mecanismo": "desconhecido",
-  "atualizado_em": "2026-10-01",
-  "proxima_revisao": "2026-10-31",
+  "atualizado_em": "2026-12-01",
+  "proxima_revisao": "2026-12-31",
   "distribuidoras": [
    "EDP ES"
   ],
@@ -4777,13 +4786,13 @@
     "url": "https://cariacica.camarasempapel.com.br/Arquivo/Documents/legislacao/html/L39082001.html",
     "titulo": "Lei 3.908/2001 — Cariacica/ES (câmara sem papel)",
     "tipo": "agregador_legislacao",
-    "data_coleta": "2026-10-01"
+    "data_coleta": "2026-12-01"
    },
    {
     "url": "https://cariacica.camarasempapel.com.br/legislacao/norma.aspx?id=15075",
     "titulo": "Norma 15075 — Cariacica/ES (câmara sem papel)",
     "tipo": "agregador_legislacao",
-    "data_coleta": "2026-10-01"
+    "data_coleta": "2026-12-01"
    }
   ],
   "pendencias": [
@@ -5039,11 +5048,11 @@
     "url": "https://legislacao.serra.es.gov.br/Arquivo/Documents/legislacao/html/L51252019.html",
     "titulo": "Lei 5.125/2019 — Serra/ES",
     "tipo": "fonte_oficial",
-    "data_coleta": "2026-10-01"
+    "data_coleta": "2026-12-01"
    }
   ],
-  "atualizado_em": "2026-10-01",
-  "proxima_revisao": "2026-10-31",
+  "atualizado_em": "2026-12-01",
+  "proxima_revisao": "2026-12-31",
   "ressalvas": [
    "Alíquotas em % sobre base fixa de R$309,26 (não é % de TIP/TEIP) — art.1º §1º; Lei 6.154/2025 alterou o §1º",
    "Tabelas I-B/I-C extraídas do HTML oficial (layout do portal sem cabeçalho visível na captura)"
@@ -5083,8 +5092,8 @@
   "tabelas": null,
   "base_legal": [],
   "fontes": [],
-  "atualizado_em": "2026-10-01",
-  "proxima_revisao": "2026-10-31",
+  "atualizado_em": "2026-12-01",
+  "proxima_revisao": "2026-12-31",
   "ressalvas": [],
   "pendencias": [
    "Rodada 2: sem tabela localizada (portal da distribuidora EDP não traz tabela por município)"
@@ -5330,11 +5339,11 @@
     "url": "https://camarasempapel.cmv.es.gov.br/Arquivo/Documents/legislacao/html/L58152002.html",
     "titulo": "Lei 5.815/2002 — Vitória/ES (câmara sem papel)",
     "tipo": "agregador_legislacao",
-    "data_coleta": "2026-10-01"
+    "data_coleta": "2026-12-01"
    }
   ],
-  "atualizado_em": "2026-10-01",
-  "proxima_revisao": "2026-10-31",
+  "atualizado_em": "2026-12-01",
+  "proxima_revisao": "2026-12-31",
   "ressalvas": [
    "Lei de 2002 — conferir alterações posteriores; percentuais sobre a tarifa (não TIP/TEIP)"
   ],
@@ -5371,8 +5380,8 @@
   "pendencias": [
    "Nova coleta — busca por portal da prefeitura/SAPL"
   ],
-  "atualizado_em": "2026-10-01",
-  "proxima_revisao": "2026-10-31",
+  "atualizado_em": "2026-12-01",
+  "proxima_revisao": "2026-12-31",
   "observacoes": "",
   "descricao": null
  },
@@ -5383,8 +5392,8 @@
   "slug": "campos-dos-goytacazes",
   "status": "parcial",
   "mecanismo": "desconhecido",
-  "atualizado_em": "2026-10-01",
-  "proxima_revisao": "2026-10-31",
+  "atualizado_em": "2026-12-01",
+  "proxima_revisao": "2026-12-31",
   "distribuidoras": [
    "ENEL RJ"
   ],
@@ -5402,7 +5411,7 @@
     "url": "https://fazenda.campos.rj.gov.br/taxas/cosip/",
     "titulo": "Secretaria de Fazenda de Campos — COSIP",
     "tipo": "fonte_oficial",
-    "data_coleta": "2026-10-01"
+    "data_coleta": "2026-12-01"
    },
    {
     "url": "https://leismunicipais.com.br/a/rj/c/campos-dos-goytacazes/lei-ordinaria/2008/807/8066/lei-ordinaria-n-8066-2008-institui-no-munic",
@@ -5412,7 +5421,8 @@
    }
   ],
   "pendencias": [
-   "Tabela de faixas/valores da COSIP (página oficial descreve critérios sem publicar a tabela)"
+   "Tabela de faixas/valores da COSIP (página oficial descreve critérios sem publicar a tabela)",
+   "Fonte inacessível na re-checagem de 2026-12-01 (HTTP 403) — valores anteriores mantidos: https://leismunicipais.com.br/a/rj/c/campos-dos-goytacazes/lei-ordinaria/2008/807/8066/lei-ordinaria-n-8066-2008-institui-no-munic"
   ],
   "ressalvas": [
    "Página da Fazenda informa que o valor varia por consumo, bandeira tarifária, classe e capacidade contratada — sem números."
@@ -5604,11 +5614,11 @@
     "url": "https://www.cmdc.rj.gov.br/?p=8691",
     "titulo": "Lei 1.715/2003 — Duque de Caxias/RJ (Câmara; texto consolidado)",
     "tipo": "fonte_oficial",
-    "data_coleta": "2026-10-01"
+    "data_coleta": "2026-12-01"
    }
   ],
-  "atualizado_em": "2026-10-01",
-  "proxima_revisao": "2026-10-31",
+  "atualizado_em": "2026-12-01",
+  "proxima_revisao": "2026-12-31",
   "ressalvas": [
    "A página apresenta várias redações sobrepostas do art. 4º (versões por % e por R$ por faixa); adotada a versão vigente (valores por faixas de consumo, Lei 3.573/2026).",
    "Valores monetários originalmente fixados pela Lei 1.764/2003."
@@ -5878,11 +5888,11 @@
     "url": "https://www.fazenda.niteroi.rj.gov.br/site/wp-content/uploads/2016/05/Resolucao-SMF-11-2015.pdf",
     "titulo": "Resolução SMF 011/2015 — Niterói/RJ (PDF oficial)",
     "tipo": "fonte_oficial",
-    "data_coleta": "2026-10-01"
+    "data_coleta": "2026-12-01"
    }
   ],
-  "atualizado_em": "2026-10-01",
-  "proxima_revisao": "2026-10-31",
+  "atualizado_em": "2026-12-01",
+  "proxima_revisao": "2026-12-31",
   "ressalvas": [
    "Valores do exercício 2016; atualização anual por nova Resolução SMF — exercício corrente não confirmado"
   ],
@@ -5917,8 +5927,8 @@
   "fontes": [],
   "ressalvas": [],
   "pendencias": [],
-  "atualizado_em": "2026-10-01",
-  "proxima_revisao": "2026-10-31",
+  "atualizado_em": "2026-12-01",
+  "proxima_revisao": "2026-12-31",
   "observacoes": "",
   "descricao": null
  },
@@ -5929,8 +5939,8 @@
   "slug": "petropolis",
   "status": "parcial",
   "mecanismo": "outro",
-  "atualizado_em": "2026-10-01",
-  "proxima_revisao": "2026-10-31",
+  "atualizado_em": "2026-12-01",
+  "proxima_revisao": "2026-12-31",
   "distribuidoras": [
    "ENEL RJ",
    "LIGHT SESA"
@@ -5949,13 +5959,13 @@
     "url": "https://petropolis.processolegislativo.com.br/areapublica/documento/?Lei/1621",
     "titulo": "Lei — Petrópolis/RJ (processo legislativo)",
     "tipo": "fonte_oficial",
-    "data_coleta": "2026-10-01"
+    "data_coleta": "2026-12-01"
    },
    {
     "url": "https://sapl.petropolis.rj.leg.br/media/sapl/public/normajuridica/2024/11643/lei_8906-2024.pdf",
     "titulo": "Lei 8.906/2024 — Petrópolis/RJ (SAPL)",
     "tipo": "fonte_oficial",
-    "data_coleta": "2026-10-01"
+    "data_coleta": "2026-12-01"
    }
   ],
   "pendencias": [
@@ -6497,13 +6507,13 @@
     "url": "https://www.legisweb.com.br/legislacao/?legislacao=483417",
     "titulo": "Lei 9.049 de 11/09/2025 - Rio de Janeiro",
     "tipo": "agregador_legislacao",
-    "data_coleta": "2026-10-01"
+    "data_coleta": "2026-12-01"
    }
   ],
   "ressalvas": [],
   "pendencias": [],
-  "atualizado_em": "2026-10-01",
-  "proxima_revisao": "2026-10-31",
+  "atualizado_em": "2026-12-01",
+  "proxima_revisao": "2026-12-31",
   "observacoes": "Isento até 120 kWh; vigência a partir de fev/2026; há 2ª tabela no Anexo (acréscimo por bandeiras) não transcrita aqui",
   "descricao": null
  },
@@ -6522,8 +6532,8 @@
   "tabelas": null,
   "base_legal": [],
   "fontes": [],
-  "atualizado_em": "2026-10-01",
-  "proxima_revisao": "2026-10-31",
+  "atualizado_em": "2026-12-01",
+  "proxima_revisao": "2026-12-31",
   "ressalvas": [],
   "pendencias": [
    "Rodada 2: sem tabela localizada"
@@ -6550,8 +6560,8 @@
   "pendencias": [
    "Nova coleta — busca por portal da prefeitura/SAPL"
   ],
-  "atualizado_em": "2026-10-01",
-  "proxima_revisao": "2026-10-31",
+  "atualizado_em": "2026-12-01",
+  "proxima_revisao": "2026-12-31",
   "observacoes": "",
   "descricao": null
  },
@@ -6562,8 +6572,8 @@
   "slug": "barueri",
   "status": "parcial",
   "mecanismo": "desconhecido",
-  "atualizado_em": "2026-10-01",
-  "proxima_revisao": "2026-10-31",
+  "atualizado_em": "2026-12-01",
+  "proxima_revisao": "2026-12-31",
   "distribuidoras": [
    "ELETROPAULO"
   ],
@@ -6581,7 +6591,7 @@
     "url": "https://barueri.sp.gov.br/Transparencia/legislacao.aspx",
     "titulo": "Barueri/SP — legislação (transparência)",
     "tipo": "fonte_oficial",
-    "data_coleta": "2026-10-01"
+    "data_coleta": "2026-12-01"
    }
   ],
   "pendencias": [
@@ -6617,11 +6627,11 @@
     "url": "https://www2.bauru.sp.gov.br/arquivos/sist_juridico/documentos/leis/lei7152.pdf",
     "titulo": "Lei 7.152/2018 — Bauru/SP (portal oficial)",
     "tipo": "fonte_oficial",
-    "data_coleta": "2026-10-01"
+    "data_coleta": "2026-12-01"
    }
   ],
-  "atualizado_em": "2026-10-01",
-  "proxima_revisao": "2026-10-31",
+  "atualizado_em": "2026-12-01",
+  "proxima_revisao": "2026-12-31",
   "ressalvas": [],
   "pendencias": [
    "Rodada 2: SAPL traz apenas metadados da Lei 5.075/2003; tabela de alíquotas não localizada"
@@ -6646,8 +6656,8 @@
   "fontes": [],
   "ressalvas": [],
   "pendencias": [],
-  "atualizado_em": "2026-10-01",
-  "proxima_revisao": "2026-10-31",
+  "atualizado_em": "2026-12-01",
+  "proxima_revisao": "2026-12-31",
   "observacoes": "",
   "descricao": null
  },
@@ -6658,8 +6668,8 @@
   "slug": "carapicuiba",
   "status": "parcial",
   "mecanismo": "valor_fixo",
-  "atualizado_em": "2026-10-01",
-  "proxima_revisao": "2026-10-31",
+  "atualizado_em": "2026-12-01",
+  "proxima_revisao": "2026-12-31",
   "distribuidoras": [
    "ELETROPAULO"
   ],
@@ -6677,7 +6687,7 @@
     "url": "https://carapicuiba.sp.gov.br/legislacao/view/5160/decreto-n-5390-de-24-de-outubro-de-2024",
     "titulo": "Decreto 5.390/2024 — Carapicuíba/SP (legislação municipal)",
     "tipo": "fonte_oficial",
-    "data_coleta": "2026-10-01"
+    "data_coleta": "2026-12-01"
    }
   ],
   "pendencias": [
@@ -6718,11 +6728,12 @@
     "data_coleta": "2026-10-01"
    }
   ],
-  "atualizado_em": "2026-10-01",
-  "proxima_revisao": "2026-10-31",
+  "atualizado_em": "2026-12-01",
+  "proxima_revisao": "2026-12-31",
   "ressalvas": [],
   "pendencias": [
-   "Rodada 2: Lei 1.745/2012 inacessível (403); tabela não obtida"
+   "Rodada 2: Lei 1.745/2012 inacessível (403); tabela não obtida",
+   "Fonte inacessível na re-checagem de 2026-12-01 (HTTP 403) — valores anteriores mantidos: https://leismunicipais.com.br/"
   ],
   "isencoes": [],
   "observacoes": ""
@@ -6746,8 +6757,8 @@
   "pendencias": [
    "Nova coleta — busca por portal da prefeitura/SAPL"
   ],
-  "atualizado_em": "2026-10-01",
-  "proxima_revisao": "2026-10-31",
+  "atualizado_em": "2026-12-01",
+  "proxima_revisao": "2026-12-31",
   "observacoes": "",
   "descricao": null
  },
@@ -6758,8 +6769,8 @@
   "slug": "franca",
   "status": "nao_encontrado",
   "mecanismo": "desconhecido",
-  "atualizado_em": "2026-10-01",
-  "proxima_revisao": "2026-10-31",
+  "atualizado_em": "2026-12-01",
+  "proxima_revisao": "2026-12-31",
   "distribuidoras": [
    "CPFL-PAULISTA"
   ],
@@ -6801,17 +6812,17 @@
     "url": "https://camaraguaruja.sp.gov.br/Arquivos/Downloads/2017128_pcosip.pdf",
     "titulo": "LC 67/2002 — Guarujá/SP (Câmara)",
     "tipo": "fonte_oficial",
-    "data_coleta": "2026-10-01"
+    "data_coleta": "2026-12-01"
    },
    {
     "url": "https://camaraguaruja.sp.gov.br/Noticia/Visualizar/1414",
     "titulo": "Câmara de Guarujá — reajuste da taxa de iluminação (12/2017)",
     "tipo": "fonte_oficial",
-    "data_coleta": "2026-10-01"
+    "data_coleta": "2026-12-01"
    }
   ],
-  "atualizado_em": "2026-10-01",
-  "proxima_revisao": "2026-10-31",
+  "atualizado_em": "2026-12-01",
+  "proxima_revisao": "2026-12-31",
   "ressalvas": [],
   "pendencias": [
    "Confirmar tabela corrente (reajustes posteriores a 2018)"
@@ -6936,10 +6947,11 @@
    "Mecanismo: residencial = R$ fixo por faixa (valor_fixo); não residencial = percentual sobre a fatura (outro). Campo 'mecanismo' registrado como 'outro'."
   ],
   "pendencias": [
-   "Confirmar número da lei de 04/07/2025 que alterou a Lei 7.345/2014 (DOM lista várias leis na mesma edição)"
+   "Confirmar número da lei de 04/07/2025 que alterou a Lei 7.345/2014 (DOM lista várias leis na mesma edição)",
+   "Fonte inacessível na re-checagem de 2026-12-01 (HTTP 403) — valores anteriores mantidos: https://www.escavador.com/diarios/6084728/DOMGRU-SP/legal/2025-07-04?page=28"
   ],
-  "atualizado_em": "2026-10-01",
-  "proxima_revisao": "2026-10-31",
+  "atualizado_em": "2026-12-01",
+  "proxima_revisao": "2026-12-31",
   "observacoes": "",
   "descricao": null
  },
@@ -6962,8 +6974,8 @@
   "pendencias": [
    "Nova coleta — busca por portal da prefeitura/SAPL"
   ],
-  "atualizado_em": "2026-10-01",
-  "proxima_revisao": "2026-10-31",
+  "atualizado_em": "2026-12-01",
+  "proxima_revisao": "2026-12-31",
   "observacoes": "",
   "descricao": null
  },
@@ -6974,8 +6986,8 @@
   "slug": "jundiai",
   "status": "parcial",
   "mecanismo": "desconhecido",
-  "atualizado_em": "2026-10-01",
-  "proxima_revisao": "2026-10-31",
+  "atualizado_em": "2026-12-01",
+  "proxima_revisao": "2026-12-31",
   "distribuidoras": [
    "CPFL-PIRATINING"
   ],
@@ -6999,11 +7011,12 @@
     "url": "https://jundiai.sp.gov.br/financas/issqn/legislacao/",
     "titulo": "Jundiaí/SP — legislação tributária (finanças)",
     "tipo": "fonte_oficial",
-    "data_coleta": "2026-10-01"
+    "data_coleta": "2026-12-01"
    }
   ],
   "pendencias": [
-   "Extrair tabela de alíquotas da LC 556/2014"
+   "Extrair tabela de alíquotas da LC 556/2014",
+   "Fonte inacessível na re-checagem de 2026-12-01 (HTTP 403) — valores anteriores mantidos: https://leismunicipais.com.br/a/sp/j/jundiai/lei-complementar/2014/56/556/lei-complementar-n-556-2014-institui-a-contribuicao-para"
   ],
   "ressalvas": [],
   "observacoes": "",
@@ -7035,11 +7048,11 @@
     "url": "https://limeira.sp.gov.br/secretarias/fazenda/codigo-tributario-municipal",
     "titulo": "Limeira/SP — CTM (PDFs 2026)",
     "tipo": "fonte_oficial",
-    "data_coleta": "2026-10-01"
+    "data_coleta": "2026-12-01"
    }
   ],
-  "atualizado_em": "2026-10-01",
-  "proxima_revisao": "2026-10-31",
+  "atualizado_em": "2026-12-01",
+  "proxima_revisao": "2026-12-31",
   "ressalvas": [],
   "pendencias": [
    "Rodada 2: PDFs do CTM não localizados; tabela não obtida"
@@ -7139,11 +7152,11 @@
     "url": "https://dom.maua.sp.gov.br/public/docs/76985da9b8996be2b3db9b2cc9763913.pdf",
     "titulo": "LC 59/2025 Anexo III — Mauá/SP (DOM)",
     "tipo": "fonte_oficial",
-    "data_coleta": "2026-10-01"
+    "data_coleta": "2026-12-01"
    }
   ],
-  "atualizado_em": "2026-10-01",
-  "proxima_revisao": "2026-10-31",
+  "atualizado_em": "2026-12-01",
+  "proxima_revisao": "2026-12-31",
   "ressalvas": [
    "Valores fixos mensais por classe (não há faixa de consumo); exercício 2026"
   ],
@@ -7171,8 +7184,8 @@
   "pendencias": [
    "Nova coleta — busca por portal da prefeitura/SAPL"
   ],
-  "atualizado_em": "2026-10-01",
-  "proxima_revisao": "2026-10-31",
+  "atualizado_em": "2026-12-01",
+  "proxima_revisao": "2026-12-31",
   "observacoes": "",
   "descricao": null
  },
@@ -7183,8 +7196,8 @@
   "slug": "osasco",
   "status": "parcial",
   "mecanismo": "desconhecido",
-  "atualizado_em": "2026-10-01",
-  "proxima_revisao": "2026-10-31",
+  "atualizado_em": "2026-12-01",
+  "proxima_revisao": "2026-12-31",
   "distribuidoras": [
    "ELETROPAULO"
   ],
@@ -7207,13 +7220,13 @@
     "url": "https://leggicomunali.it/codigo-tributario-osasco-sp",
     "titulo": "Código Tributário de Osasco/SP (agregador)",
     "tipo": "agregador_legislacao",
-    "data_coleta": "2026-10-01"
+    "data_coleta": "2026-12-01"
    },
    {
     "url": "https://sf.osasco.sp.gov.br/pages/legislacao/demais-legislacoes",
     "titulo": "Osasco/SP — Secretaria da Fazenda, legislação",
     "tipo": "fonte_oficial",
-    "data_coleta": "2026-10-01"
+    "data_coleta": "2026-12-01"
    }
   ],
   "pendencias": [
@@ -7249,17 +7262,17 @@
     "url": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/04/08/piracicaba-aumenta-taxa-de-iluminacao-publica-a-partir-de-maio-confira-valores.ghtml",
     "titulo": "g1 — reajuste da Cosip Piracicaba (04/2026)",
     "tipo": "noticia",
-    "data_coleta": "2026-10-01"
+    "data_coleta": "2026-12-01"
    },
    {
     "url": "https://radiopiracicaba.com.br/post/211091/cosip-e-atualizada-e-reduz-valor-da-taxa-de-iluminacao-publica-na-conta-de-energia-em-piracicaba",
     "titulo": "Rádio Piracicaba — Cosip atualizada e reduz valor (04/2026)",
     "tipo": "noticia",
-    "data_coleta": "2026-10-01"
+    "data_coleta": "2026-12-01"
    }
   ],
-  "atualizado_em": "2026-10-01",
-  "proxima_revisao": "2026-10-31",
+  "atualizado_em": "2026-12-01",
+  "proxima_revisao": "2026-12-31",
   "ressalvas": [],
   "pendencias": [
    "Tabela completa (demais faixas residenciais e não residenciais) e número do decreto vigente"
@@ -7300,15 +7313,15 @@
     "url": "https://www.praiagrande.sp.gov.br/Administracao/leisdecretos_view.asp?codLeis=2571",
     "titulo": "Praia Grande/SP — consulta de leis",
     "tipo": "fonte_oficial",
-    "data_coleta": "2026-10-01"
+    "data_coleta": "2026-12-01"
    }
   ],
   "ressalvas": [],
   "pendencias": [
    "Extrair tabela de alíquotas vigente"
   ],
-  "atualizado_em": "2026-10-01",
-  "proxima_revisao": "2026-10-31",
+  "atualizado_em": "2026-12-01",
+  "proxima_revisao": "2026-12-31",
   "observacoes": "",
   "descricao": null
  },
@@ -7319,8 +7332,8 @@
   "slug": "ribeirao-preto",
   "status": "completo",
   "mecanismo": "valor_fixo",
-  "atualizado_em": "2026-10-01",
-  "proxima_revisao": "2026-10-31",
+  "atualizado_em": "2026-12-01",
+  "proxima_revisao": "2026-12-31",
   "distribuidoras": [
    "CPFL-PAULISTA"
   ],
@@ -7393,7 +7406,7 @@
     "url": "https://www.ribeiraopreto.sp.gov.br/legislacao-municipal/pesquisa/lei/6442",
     "titulo": "LC 1.430/2002 — CIP Ribeirão Preto/SP (portal oficial, texto consolidado)",
     "tipo": "fonte_oficial",
-    "data_coleta": "2026-10-01"
+    "data_coleta": "2026-12-01"
    },
    {
     "url": "https://leis.org/municipais/sp/ribeirao-preto/lei/lei-complementar/2023/3156/lei-complementar-n-3156-2023-dispoe-sobre-a-contribu",
@@ -7402,7 +7415,9 @@
     "data_coleta": "2026-10-01"
    }
   ],
-  "pendencias": [],
+  "pendencias": [
+   "Fonte inacessível na re-checagem de 2026-12-01 (HTTP 403) — valores anteriores mantidos: https://leis.org/municipais/sp/ribeirao-preto/lei/lei-complementar/2023/3156/lei-complementar-n-3156-2023-dispoe-sobre-a-contribu"
+  ],
   "ressalvas": [
    "Tabela extraída da redação de 2002; existe a LC 3.156/2023 que dispõe sobre a contribuição — reajuste de valores a confirmar.",
    "Linhas 'INDUSTRIAL' apresentam dois valores (R$ 5,00 e R$ 4,00) para todas as faixas — provável desdobramento comercial/industrial; conferir cabeçalho original."
@@ -7425,8 +7440,8 @@
   "tabelas": null,
   "base_legal": [],
   "fontes": [],
-  "atualizado_em": "2026-10-01",
-  "proxima_revisao": "2026-10-31",
+  "atualizado_em": "2026-12-01",
+  "proxima_revisao": "2026-12-31",
   "ressalvas": [],
   "pendencias": [
    "Rodada 2: sem tabela localizada"
@@ -7454,8 +7469,8 @@
   "pendencias": [
    "Nova coleta — busca por portal da prefeitura/SAPL"
   ],
-  "atualizado_em": "2026-10-01",
-  "proxima_revisao": "2026-10-31",
+  "atualizado_em": "2026-12-01",
+  "proxima_revisao": "2026-12-31",
   "observacoes": "",
   "descricao": null
  },
@@ -7466,8 +7481,8 @@
   "slug": "sao-bernardo-do-campo",
   "status": "parcial",
   "mecanismo": "desconhecido",
-  "atualizado_em": "2026-10-01",
-  "proxima_revisao": "2026-10-31",
+  "atualizado_em": "2026-12-01",
+  "proxima_revisao": "2026-12-31",
   "distribuidoras": [
    "ELETROPAULO"
   ],
@@ -7496,11 +7511,12 @@
     "url": "https://guiadeservicos.saobernardo.sp.gov.br/guia-de-servicos/servicos/215161/mostrar",
     "titulo": "Guia de Serviços — São Bernardo do Campo/SP",
     "tipo": "fonte_oficial",
-    "data_coleta": "2026-10-01"
+    "data_coleta": "2026-12-01"
    }
   ],
   "pendencias": [
-   "Extrair tabela de valores da CIP (Lei 5.114/2002 / Lei 6.635/2018)"
+   "Extrair tabela de valores da CIP (Lei 5.114/2002 / Lei 6.635/2018)",
+   "Fonte inacessível na re-checagem de 2026-12-01 (HTTP 403) — valores anteriores mantidos: https://www.jusbrasil.com.br/legislacao/701618/lei-5114-02"
   ],
   "ressalvas": [],
   "observacoes": "",
@@ -7524,8 +7540,8 @@
   "tabelas": null,
   "base_legal": [],
   "fontes": [],
-  "atualizado_em": "2026-10-01",
-  "proxima_revisao": "2026-10-31",
+  "atualizado_em": "2026-12-01",
+  "proxima_revisao": "2026-12-31",
   "ressalvas": [],
   "pendencias": [
    "Rodada 2: sem tabela localizada"
@@ -7792,7 +7808,7 @@
     "url": "https://servicos.sjc.sp.gov.br/Legislacao/Arquivos/LeisComplementares/2014/LC_2014_00000562.pdf",
     "titulo": "LC 562/2014 - São José dos Campos (Anexo Único)",
     "tipo": "fonte_oficial",
-    "data_coleta": "2026-10-01"
+    "data_coleta": "2026-12-01"
    }
   ],
   "ressalvas": [
@@ -7803,8 +7819,8 @@
   "pendencias": [
    "Confirmar valores reajustados pelo IPCA para o exercício corrente"
   ],
-  "atualizado_em": "2026-10-01",
-  "proxima_revisao": "2026-10-31",
+  "atualizado_em": "2026-12-01",
+  "proxima_revisao": "2026-12-31",
   "observacoes": "",
   "descricao": null
  },
@@ -8249,13 +8265,13 @@
     "url": "https://sinesp.org.br/multimidia/publicacoes-sinesp/category/47-legislacao-geral?download=9057:portaria-sf-330-2025",
     "titulo": "Anexo Único Portaria SF 330/2025 - Prefeitura de São Paulo",
     "tipo": "agregador_legislacao",
-    "data_coleta": "2026-10-01"
+    "data_coleta": "2026-12-01"
    }
   ],
   "ressalvas": [],
   "pendencias": [],
-  "atualizado_em": "2026-10-01",
-  "proxima_revisao": "2026-10-31",
+  "atualizado_em": "2026-12-01",
+  "proxima_revisao": "2026-12-31",
   "observacoes": "Tabela oficial 2026; valores corrigidos pela Portaria SF anual",
   "descricao": null
  },
@@ -8289,10 +8305,11 @@
   ],
   "ressalvas": [],
   "pendencias": [
-   "Extrair valores do decreto (portal leis.org deu 403 no acesso direto)"
+   "Extrair valores do decreto (portal leis.org deu 403 no acesso direto)",
+   "Fonte inacessível na re-checagem de 2026-12-01 (HTTP 403) — valores anteriores mantidos: https://leis.org/municipais/sp/sao-vicente/lei/decreto/2024/6635/"
   ],
-  "atualizado_em": "2026-10-01",
-  "proxima_revisao": "2026-10-31",
+  "atualizado_em": "2026-12-01",
+  "proxima_revisao": "2026-12-31",
   "observacoes": "",
   "descricao": null
  },
@@ -8303,8 +8320,8 @@
   "slug": "sorocaba",
   "status": "parcial",
   "mecanismo": "desconhecido",
-  "atualizado_em": "2026-10-01",
-  "proxima_revisao": "2026-10-31",
+  "atualizado_em": "2026-12-01",
+  "proxima_revisao": "2026-12-31",
   "distribuidoras": [
    "CERIM",
    "CPFL-PIRATINING"
@@ -8329,11 +8346,12 @@
     "url": "https://sorocaba.camarasempapel.com.br/legislacao/",
     "titulo": "Câmara de Sorocaba — legislação (câmara sem papel)",
     "tipo": "agregador_legislacao",
-    "data_coleta": "2026-10-01"
+    "data_coleta": "2026-12-01"
    }
   ],
   "pendencias": [
-   "Extrair tabela de alíquotas da Lei 7.631/2005 (portal com timeout)"
+   "Extrair tabela de alíquotas da Lei 7.631/2005 (portal com timeout)",
+   "Fonte inacessível na re-checagem de 2026-12-01 (HTTP 403) — valores anteriores mantidos: https://leismunicipais.com.br/a/sp/s/sorocaba/lei-ordinaria/2005/764/7631/lei-ordinaria-n-7631-2005-dispoe-sobre-a-instituicao-da-"
   ],
   "ressalvas": [],
   "observacoes": "",
@@ -8368,11 +8386,12 @@
     "data_coleta": "2026-10-01"
    }
   ],
-  "atualizado_em": "2026-10-01",
-  "proxima_revisao": "2026-10-31",
+  "atualizado_em": "2026-12-01",
+  "proxima_revisao": "2026-12-31",
   "ressalvas": [],
   "pendencias": [
-   "Rodada 2: LC 399/2024 inacessível; tabela não obtida"
+   "Rodada 2: LC 399/2024 inacessível; tabela não obtida",
+   "Fonte inacessível na re-checagem de 2026-12-01 (HTTP 403) — valores anteriores mantidos: https://legislacaodigital.com.br/"
   ],
   "isencoes": [],
   "observacoes": ""
@@ -8440,12 +8459,14 @@
     "data_coleta": "2026-10-01"
    }
   ],
-  "atualizado_em": "2026-10-01",
-  "proxima_revisao": "2026-10-31",
+  "atualizado_em": "2026-12-01",
+  "proxima_revisao": "2026-12-31",
   "ressalvas": [
    "Redação consolidada: 3% residencial e não residencial (texto original citava 6% não residencial)"
   ],
-  "pendencias": [],
+  "pendencias": [
+   "Fonte inacessível na re-checagem de 2026-12-01 (HTTP 404) — valores anteriores mantidos: https://suzano.sp.gov.br/wp-content/uploads/2018/11/262-14-Contribuicao-de-Iluminacao-Publica-CIP.pdf"
+  ],
   "isencoes": [
    {
     "tipo": "outras_condicoes",
@@ -8525,11 +8546,11 @@
     "url": "https://www.taubate.sp.gov.br/anexos/leis/2014/358%20CONTRIBUICAO%20PARA%20CUSTEIO%20SERVICO%20ILUMINACAO%20PUBLICA.pdf",
     "titulo": "LC 358/2014 — Taubaté/SP (PDF oficial)",
     "tipo": "fonte_oficial",
-    "data_coleta": "2026-10-01"
+    "data_coleta": "2026-12-01"
    }
   ],
-  "atualizado_em": "2026-10-01",
-  "proxima_revisao": "2026-10-31",
+  "atualizado_em": "2026-12-01",
+  "proxima_revisao": "2026-12-31",
   "ressalvas": [
    "Transcrita apenas a tabela residencial; o PDF contém tabelas de comercial/industrial/poder público/rural e lotes (R$/m²)"
   ],
@@ -8655,11 +8676,11 @@
     "url": "https://sapl.cascavel.pr.leg.br/media/sapl/public/materialegislativa/2015/8271/8271_texto_integral.pdf",
     "titulo": "Lei 6.572/2015 — Cascavel/PR (SAPL)",
     "tipo": "fonte_oficial",
-    "data_coleta": "2026-10-01"
+    "data_coleta": "2026-12-01"
    }
   ],
-  "atualizado_em": "2026-10-01",
-  "proxima_revisao": "2026-10-31",
+  "atualizado_em": "2026-12-01",
+  "proxima_revisao": "2026-12-31",
   "ressalvas": [
    "Arquivo acessado é o anteprojeto/lei de 2015 — conferir sanção e alterações; tabelas comercial/industrial/poder público não transcritas",
    "Valores em R$ fixos indexados à UVC (R$ 62,35 no documento)"
@@ -9018,13 +9039,13 @@
     "url": "https://www.legisweb.com.br/legislacao/?legislacao=420237",
     "titulo": "LC 129/2021 - Curitiba (Anexos I e II)",
     "tipo": "agregador_legislacao",
-    "data_coleta": "2026-10-01"
+    "data_coleta": "2026-12-01"
    }
   ],
   "ressalvas": [],
   "pendencias": [],
-  "atualizado_em": "2026-10-01",
-  "proxima_revisao": "2026-10-31",
+  "atualizado_em": "2026-12-01",
+  "proxima_revisao": "2026-12-31",
   "observacoes": "Isenção residencial ≤100 kWh. TEIP = B4a sem tributos (MWh), atualizada por Resolução Homologatória ANEEL",
   "descricao": null
  },
@@ -9059,15 +9080,16 @@
     "url": "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/normajuridica/2022/1417/390.pdf",
     "titulo": "LC 390/2022 — Foz do Iguaçu (altera o CTM LC 82/2003)",
     "tipo": "fonte_oficial",
-    "data_coleta": "2026-10-01"
+    "data_coleta": "2026-12-01"
    }
   ],
   "ressalvas": [],
   "pendencias": [
-   "Tabela de consumo para imóveis LIGADOS à rede fica na concessionária (art.617 CTM) — obter da Copel"
+   "Tabela de consumo para imóveis LIGADOS à rede fica na concessionária (art.617 CTM) — obter da Copel",
+   "Fonte inacessível na re-checagem de 2026-12-01 (HTTP ERR) — valores anteriores mantidos: https://foz.pr.gov.br/wp-content/uploads/2025/09/EDITAL-DE-LANCAMENTO-TCL-E-COSIP-2025.pdf"
   ],
-  "atualizado_em": "2026-10-01",
-  "proxima_revisao": "2026-10-31",
+  "atualizado_em": "2026-12-01",
+  "proxima_revisao": "2026-12-31",
   "observacoes": "",
   "descricao": null
  },
@@ -9078,8 +9100,8 @@
   "slug": "londrina",
   "status": "completo",
   "mecanismo": "outro",
-  "atualizado_em": "2026-10-01",
-  "proxima_revisao": "2026-10-31",
+  "atualizado_em": "2026-12-01",
+  "proxima_revisao": "2026-12-31",
   "distribuidoras": [
    "COPEL-DIS"
   ],
@@ -9247,19 +9269,19 @@
     "url": "https://www.cloudsoftcam.com.br/PR/LONDRINA/upload/2025/09/202509151415411757956541b6fe20.pdf",
     "titulo": "COSIP Londrina — Tabela Única (Diário Oficial)",
     "tipo": "fonte_oficial",
-    "data_coleta": "2026-10-01"
+    "data_coleta": "2026-12-01"
    },
    {
     "url": "https://www.cml.pr.gov.br/proposicoes/Leis/2025/1/0/264681",
     "titulo": "Câmara Municipal de Londrina — proposição da nova COSIP",
     "tipo": "fonte_oficial",
-    "data_coleta": "2026-10-01"
+    "data_coleta": "2026-12-01"
    },
    {
     "url": "https://cbnlondrina.com.br/materias/camara-de-londrina-aprova-nova-cosip-para-iluminacao-e-seguranca-publica",
     "titulo": "CBN Londrina - nova Cosip aprovada",
     "tipo": "noticia",
-    "data_coleta": "2026-10-01"
+    "data_coleta": "2026-12-01"
    }
   ],
   "pendencias": [
@@ -9601,17 +9623,17 @@
     "url": "https://sapl.cmm.pr.gov.br/norma/15032",
     "titulo": "LC 1.506/2025 — Maringá/PR (SAPL)",
     "tipo": "fonte_oficial",
-    "data_coleta": "2026-10-01"
+    "data_coleta": "2026-12-01"
    },
    {
     "url": "https://sapl.cmm.pr.gov.br/media/sapl/public/anexonormajuridica/2025/189/anexo_19.pdf",
     "titulo": "Anexo XIX — Tabela da CCSIP (exercício 2026), Maringá/PR",
     "tipo": "fonte_oficial",
-    "data_coleta": "2026-10-01"
+    "data_coleta": "2026-12-01"
    }
   ],
-  "atualizado_em": "2026-10-01",
-  "proxima_revisao": "2026-10-31",
+  "atualizado_em": "2026-12-01",
+  "proxima_revisao": "2026-12-31",
   "ressalvas": [
    "CCSIP calculada como percentual sobre a UVC (Unidade de Valor para Custeio); a tabela traz também o valor mensal em R$.",
    "Imóveis territoriais (sem unidade consumidora) usam faixa por testada (m), não kWh — não incluídos aqui."
@@ -9652,13 +9674,13 @@
     "url": "https://pontagrossa.pr.gov.br/iluminacao-publica/",
     "titulo": "Ponta Grossa/PR — iluminação pública (portal oficial)",
     "tipo": "fonte_oficial",
-    "data_coleta": "2026-10-01"
+    "data_coleta": "2026-12-01"
    },
    {
     "url": "https://www.jusdiario.com.br/noticia/lei-ordinaria-16017-2026-dispoe-sobre-a-contribuicao-para-custeio",
     "titulo": "JusDiário — Lei Ordinária 16.017/2026 (COSIP-PG), Ponta Grossa",
     "tipo": "noticia",
-    "data_coleta": "2026-10-01"
+    "data_coleta": "2026-12-01"
    }
   ],
   "ressalvas": [
@@ -9669,8 +9691,8 @@
   "pendencias": [
    "Obter o texto integral da Lei 16.017/2026 para a tabela exata de faixas/percentuais da COSIP-PG"
   ],
-  "atualizado_em": "2026-10-01",
-  "proxima_revisao": "2026-10-31",
+  "atualizado_em": "2026-12-01",
+  "proxima_revisao": "2026-12-31",
   "observacoes": "Rodada 2: localizada a norma (Lei 16.017/2026) e a UVC (R$ 114,60); tabela completa de faixas ainda não extraída (fonte jornalística apenas).",
   "descricao": null
  },
@@ -9681,8 +9703,8 @@
   "slug": "sao-jose-dos-pinhais",
   "status": "parcial",
   "mecanismo": "desconhecido",
-  "atualizado_em": "2026-10-01",
-  "proxima_revisao": "2026-10-31",
+  "atualizado_em": "2026-12-01",
+  "proxima_revisao": "2026-12-31",
   "distribuidoras": [
    "COPEL-DIS"
   ],
@@ -9710,7 +9732,9 @@
    }
   ],
   "pendencias": [
-   "Obter texto da Lei 383/2002 (portais deram 403)"
+   "Obter texto da Lei 383/2002 (portais deram 403)",
+   "Fonte inacessível na re-checagem de 2026-12-01 (HTTP 403) — valores anteriores mantidos: https://leismunicipais.com.br/a/pr/s/sao-jose-dos-pinhais/lei-ordinaria/2002/39/383/lei-ordinaria-n-383-2002-institui-no-municipio",
+   "Fonte inacessível na re-checagem de 2026-12-01 (HTTP 403) — valores anteriores mantidos: https://www.sjp.pr.gov.br/servicos/servicos-do-cidadao/iluminacao-publica-e-limpeza/"
   ],
   "ressalvas": [],
   "observacoes": "",
@@ -10332,17 +10356,17 @@
     "url": "https://www.blumenau.sc.gov.br/governo/secretaria-de-gestao-financeira/pagina/codigo-tributario-sefaz",
     "titulo": "Sefaz Blumenau/SC — código tributário (index)",
     "tipo": "fonte_oficial",
-    "data_coleta": "2026-10-01"
+    "data_coleta": "2026-12-01"
    },
    {
     "url": "https://www.blumenau.sc.gov.br/secretarias/secretaria-de-gestao-financeira/pagina/codigo-tributario-sefaz&download=c4438d65c3a07de4fb3959c337662d29",
     "titulo": "Tabela da COSIP - 2026 (Blumenau/SC) - PDF",
     "tipo": "fonte_oficial",
-    "data_coleta": "2026-10-01"
+    "data_coleta": "2026-12-01"
    }
   ],
-  "atualizado_em": "2026-10-01",
-  "proxima_revisao": "2026-10-31",
+  "atualizado_em": "2026-12-01",
+  "proxima_revisao": "2026-12-31",
   "ressalvas": [
    "Tabela COSIP 2026 em PDF multi-coluna (5 tabelas): mapeamento Tabela I=Residencial, II=Comerciais/Serviços, III=Industrial, IV=Poderes Públicos, V=Primários/Rural, reconstruído do layout — conferir.",
    "Valores 0,00 nas faixas iniciais replicados conforme o documento."
@@ -10579,7 +10603,7 @@
     "url": "https://www.legisweb.com.br/legislacao/?legislacao=496640",
     "titulo": "LC 790/2026 - Florianópolis (COSISP)",
     "tipo": "agregador_legislacao",
-    "data_coleta": "2026-10-01"
+    "data_coleta": "2026-12-01"
    }
   ],
   "ressalvas": [
@@ -10587,8 +10611,8 @@
    "Para imóveis não edificados, aplica-se a faixa IV, podendo ser lançado anualmente (x12) junto ao IPTU."
   ],
   "pendencias": [],
-  "atualizado_em": "2026-10-01",
-  "proxima_revisao": "2026-10-31",
+  "atualizado_em": "2026-12-01",
+  "proxima_revisao": "2026-12-31",
   "observacoes": "",
   "descricao": null
  },
@@ -10611,21 +10635,21 @@
     "url": "https://ecoaenergias.com.br/blog/cobranca-cosip-joinville/",
     "titulo": "Ecoa Energias - cobrança da COSIP em Joinville",
     "tipo": "noticia",
-    "data_coleta": "2026-10-01"
+    "data_coleta": "2026-12-01"
    },
    {
     "url": "https://www.joinville.sc.gov.br/servicos/requerer-isencao-de-cosip/",
     "titulo": "Prefeitura de Joinville - requerer isenção de COSIP",
     "tipo": "fonte_oficial",
-    "data_coleta": "2026-10-01"
+    "data_coleta": "2026-12-01"
    }
   ],
   "ressalvas": [],
   "pendencias": [
    "Texto da lei municipal da COSIP de Joinville e valores vigentes da UPM"
   ],
-  "atualizado_em": "2026-10-01",
-  "proxima_revisao": "2026-10-31",
+  "atualizado_em": "2026-12-01",
+  "proxima_revisao": "2026-12-31",
   "observacoes": "",
   "descricao": null
  },
@@ -10636,8 +10660,8 @@
   "slug": "canoas",
   "status": "parcial",
   "mecanismo": "desconhecido",
-  "atualizado_em": "2026-10-01",
-  "proxima_revisao": "2026-10-31",
+  "atualizado_em": "2026-12-01",
+  "proxima_revisao": "2026-12-31",
   "distribuidoras": [
    "RGE SUL"
   ],
@@ -10655,7 +10679,7 @@
     "url": "https://canoas.rs.gov.br/servicos/legislacao-tributaria-municipal-2/",
     "titulo": "Canoas/RS — legislação tributária",
     "tipo": "fonte_oficial",
-    "data_coleta": "2026-10-01"
+    "data_coleta": "2026-12-01"
    },
    {
     "url": "https://leis.org/municipais/rs/canoas/lei/lei-ordinaria/2025/6838/lei-ordinaria-n-6838-2025-altera-os-artigos-85-a-85-b-e-85-c-da-",
@@ -10665,7 +10689,8 @@
    }
   ],
   "pendencias": [
-   "Extrair alíquotas dos arts. 85-A a 85-C (texto integral inacessível)"
+   "Extrair alíquotas dos arts. 85-A a 85-C (texto integral inacessível)",
+   "Fonte inacessível na re-checagem de 2026-12-01 (HTTP 403) — valores anteriores mantidos: https://leis.org/municipais/rs/canoas/lei/lei-ordinaria/2025/6838/lei-ordinaria-n-6838-2025-altera-os-artigos-85-a-85-b-e-85-c-da-"
   ],
   "ressalvas": [],
   "observacoes": "",
@@ -10697,11 +10722,11 @@
     "url": "https://www.camaracaxias.rs.gov.br/noticias/index/22791",
     "titulo": "Câmara de Caxias do Sul — PLC 34/2021",
     "tipo": "fonte_oficial",
-    "data_coleta": "2026-10-01"
+    "data_coleta": "2026-12-01"
    }
   ],
-  "atualizado_em": "2026-10-01",
-  "proxima_revisao": "2026-10-31",
+  "atualizado_em": "2026-12-01",
+  "proxima_revisao": "2026-12-31",
   "ressalvas": [],
   "pendencias": [
    "Rodada 2: link do PLC 34/2021 na notícia aponta para documento diverso (permissão de subsolo); tabela não obtida"
@@ -10867,11 +10892,11 @@
     "url": "https://pelotas.com.br/storage/iluminacao/ContribuicaoIluminacaoPublica.pdf",
     "titulo": "COSIP Pelotas/RS (PDF prefeitura)",
     "tipo": "fonte_oficial",
-    "data_coleta": "2026-10-01"
+    "data_coleta": "2026-12-01"
    }
   ],
-  "atualizado_em": "2026-10-01",
-  "proxima_revisao": "2026-10-31",
+  "atualizado_em": "2026-12-01",
+  "proxima_revisao": "2026-12-31",
   "ressalvas": [
    "Número da lei sancionada não identificado no PDF (só Mensagem 042/2019); industrial/poder público têm % próprios não transcritos"
   ],
@@ -10948,7 +10973,7 @@
     "url": "https://www.legisweb.com.br/legislacao/?legislacao=176971",
     "titulo": "Lei nº 9.329/2003 - Porto Alegre (CIP)",
     "tipo": "agregador_legislacao",
-    "data_coleta": "2026-10-01"
+    "data_coleta": "2026-12-01"
    }
   ],
   "ressalvas": [
@@ -10958,8 +10983,8 @@
   "pendencias": [
    "Confirmar alíquotas vigentes no exercício atual e rol de isenções do art. 5º"
   ],
-  "atualizado_em": "2026-10-01",
-  "proxima_revisao": "2026-10-31",
+  "atualizado_em": "2026-12-01",
+  "proxima_revisao": "2026-12-31",
   "observacoes": "",
   "descricao": null
  },
@@ -10993,27 +11018,27 @@
     "url": "https://www.legisweb.com.br/legislacao/?id=393982",
     "titulo": "Lei Complementar 386/2020 - Campo Grande",
     "tipo": "agregador_legislacao",
-    "data_coleta": "2026-10-01"
+    "data_coleta": "2026-12-01"
    },
    {
     "url": "https://www.normasbrasil.com.br/norma/lei-complementar-58-2003-campo-grande_326693.html",
     "titulo": "LC 58/2003 — Campo Grande (COSIP, texto integral)",
     "tipo": "agregador_legislacao",
-    "data_coleta": "2026-10-01"
+    "data_coleta": "2026-12-01"
    },
    {
     "url": "https://www.legisweb.com.br/legislacao/?id=393982",
     "titulo": "LC 386/2020 — Campo Grande (isenção Tarifa Social)",
     "tipo": "agregador_legislacao",
-    "data_coleta": "2026-10-01"
+    "data_coleta": "2026-12-01"
    }
   ],
   "ressalvas": [],
   "pendencias": [
    "Localizar a 'Tabela Única' anexa à LC 58/2003 (valores por faixa de consumo) e as leis posteriores que a atualizaram"
   ],
-  "atualizado_em": "2026-10-01",
-  "proxima_revisao": "2026-10-31",
+  "atualizado_em": "2026-12-01",
+  "proxima_revisao": "2026-12-31",
   "observacoes": "Rodada 2: localizadas LC 58/2003 e LC 386/2020; a Tabela Única de valores (anexa) não está reproduzida nas fontes textuais.",
   "descricao": null
  },
@@ -11507,13 +11532,13 @@
     "url": "https://www.legisweb.com.br/legislacao/?legislacao=279894",
     "titulo": "LC 366/2014 - Cuiabá (Tabelas I e II)",
     "tipo": "agregador_legislacao",
-    "data_coleta": "2026-10-01"
+    "data_coleta": "2026-12-01"
    },
    {
     "url": "https://www.legisweb.com.br/legislacao/?legislacao=173892",
     "titulo": "LC 87/2002 - Cuiabá",
     "tipo": "agregador_legislacao",
-    "data_coleta": "2026-10-01"
+    "data_coleta": "2026-12-01"
    }
   ],
   "ressalvas": [
@@ -11523,8 +11548,8 @@
   "pendencias": [
    "Verificar eventual lei posterior que altere as Tabelas I e II de Cuiabá"
   ],
-  "atualizado_em": "2026-10-01",
-  "proxima_revisao": "2026-10-31",
+  "atualizado_em": "2026-12-01",
+  "proxima_revisao": "2026-12-31",
   "observacoes": "",
   "descricao": null
  },
@@ -11535,8 +11560,8 @@
   "slug": "varzea-grande",
   "status": "parcial",
   "mecanismo": "desconhecido",
-  "atualizado_em": "2026-10-01",
-  "proxima_revisao": "2026-10-31",
+  "atualizado_em": "2026-12-01",
+  "proxima_revisao": "2026-12-31",
   "distribuidoras": [
    "EMT"
   ],
@@ -11554,13 +11579,13 @@
     "url": "https://www.varzeagrande.mt.gov.br/",
     "titulo": "Várzea Grande/MT — portal oficial",
     "tipo": "fonte_oficial",
-    "data_coleta": "2026-10-01"
+    "data_coleta": "2026-12-01"
    },
    {
     "url": "https://www.varzeagrande.mt.gov.br/legislacao",
     "titulo": "Várzea Grande/MT — legislação (redireciona a leismunicipais)",
     "tipo": "fonte_oficial",
-    "data_coleta": "2026-10-01"
+    "data_coleta": "2026-12-01"
    }
   ],
   "pendencias": [
@@ -11602,17 +11627,17 @@
     "url": "https://sapl.anapolis.go.leg.br/media/sapl/public/normajuridica/2006/218/218_texto_integral.pdf",
     "titulo": "CTM — Anápolis/GO (SAPL)",
     "tipo": "fonte_oficial",
-    "data_coleta": "2026-10-01"
+    "data_coleta": "2026-12-01"
    },
    {
     "url": "https://dom.anapolis.go.gov.br/materias/39865",
     "titulo": "DOM Anápolis — regulamento CIP 2025 (Anexo II Zoneamento)",
     "tipo": "fonte_oficial",
-    "data_coleta": "2026-10-01"
+    "data_coleta": "2026-12-01"
    }
   ],
-  "atualizado_em": "2026-10-01",
-  "proxima_revisao": "2026-10-31",
+  "atualizado_em": "2026-12-01",
+  "proxima_revisao": "2026-12-31",
   "ressalvas": [
    "A CIP de imóveis edificados é rateada por zona fiscal (não por faixa de consumo); o schema de tabelas exige faixa_kwh, por isso os valores ficam em observações."
   ],
@@ -11646,8 +11671,8 @@
   "fontes": [],
   "ressalvas": [],
   "pendencias": [],
-  "atualizado_em": "2026-10-01",
-  "proxima_revisao": "2026-10-31",
+  "atualizado_em": "2026-12-01",
+  "proxima_revisao": "2026-12-31",
   "observacoes": "",
   "descricao": null
  },
@@ -11658,8 +11683,8 @@
   "slug": "goiania",
   "status": "parcial",
   "mecanismo": "outro",
-  "atualizado_em": "2026-10-01",
-  "proxima_revisao": "2026-10-31",
+  "atualizado_em": "2026-12-01",
+  "proxima_revisao": "2026-12-31",
   "distribuidoras": [
    "EQUATORIAL GO"
   ],
@@ -11687,7 +11712,7 @@
     "url": "https://www.legisweb.com.br/legislacao/?id=500579",
     "titulo": "Decreto 166/2026 - Goiânia (altera RCTM)",
     "tipo": "agregador_legislacao",
-    "data_coleta": "2026-10-01"
+    "data_coleta": "2026-12-01"
    }
   ],
   "pendencias": [
@@ -11730,11 +11755,11 @@
     "url": "https://www.lefisc.com.br/banco/estadual/df/2002/decreto23499_02.htm",
     "titulo": "Decreto 23.499/2002 - DF",
     "tipo": "agregador_legislacao",
-    "data_coleta": "2026-10-01"
+    "data_coleta": "2026-12-01"
    }
   ],
-  "atualizado_em": "2026-10-01",
-  "proxima_revisao": "2026-10-31",
+  "atualizado_em": "2026-12-01",
+  "proxima_revisao": "2026-12-31",
   "ressalvas": [],
   "pendencias": [
    "Rodada 2: decreto anual (2026) com a tabela vigente não localizado"
