@@ -1527,20 +1527,94 @@
   "distribuidoras": [
    "CEMIG-D"
   ],
-  "status": "nao_encontrado",
-  "mecanismo": "desconhecido",
-  "exercicio": null,
-  "tabelas": null,
+  "status": "completo",
+  "mecanismo": "percentual_base",
+  "exercicio": 2015,
+  "tabelas": {
+   "consumo_mensal": [
+    {
+     "faixa_kwh": {
+      "min": 0,
+      "max": 100
+     },
+     "valor": 1.0,
+     "unidade": "PERCENTUAL_BASE",
+     "nota": "1,00% da TCIP — residencial até 100 kWh é isento (art. 5º da Lei 8.468/2002)"
+    },
+    {
+     "faixa_kwh": {
+      "min": 101,
+      "max": 200
+     },
+     "valor": 4.0,
+     "unidade": "PERCENTUAL_BASE",
+     "nota": "4,00% da TCIP"
+    },
+    {
+     "faixa_kwh": {
+      "min": 201,
+      "max": 300
+     },
+     "valor": 6.0,
+     "unidade": "PERCENTUAL_BASE",
+     "nota": "6,00% da TCIP"
+    },
+    {
+     "faixa_kwh": {
+      "min": 301,
+      "max": 500
+     },
+     "valor": 8.0,
+     "unidade": "PERCENTUAL_BASE",
+     "nota": "8,00% da TCIP"
+    },
+    {
+     "faixa_kwh": {
+      "min": 501,
+      "max": null
+     },
+     "valor": 10.0,
+     "unidade": "PERCENTUAL_BASE",
+     "nota": "10,00% da TCIP"
+    }
+   ],
+   "sem_medidor": [
+    {
+     "faixa_kwh": {
+      "min": null,
+      "max": null
+     },
+     "valor": 60.0,
+     "unidade": "PERCENTUAL_BASE",
+     "nota": "60,00% da TCIP ao ano — imóvel sem medidor (cobrado com o IPTU)"
+    }
+   ]
+  },
   "base_legal": [],
-  "fontes": [],
+  "fontes": [
+   {
+    "url": "https://prefeitura.pbh.gov.br/fazenda/tributos/taxas",
+    "titulo": "CCIP — Contribuição para o Custeio dos Serviços de Iluminação Pública (Anexo Único da Lei 8.468/2002, red. Lei 10.894/2015) — Prefeitura de Belo Horizonte",
+    "tipo": "fonte_oficial",
+    "data_coleta": "2026-12-01"
+   }
+  ],
   "atualizado_em": "2026-12-01",
   "proxima_revisao": "2026-12-31",
-  "ressalvas": [],
-  "pendencias": [
-   "Rodada 2: nova coleta sem tabela/lei localizada"
+  "ressalvas": [
+   "Percentual incide sobre a TCIP, cujo valor em R$/kWh varia conforme a tarifa homologada pela ANEEL — o valor em reais da contribuição muda sem alteração da lei."
   ],
-  "isencoes": [],
-  "observacoes": ""
+  "pendencias": [],
+  "isencoes": [
+   {
+    "tipo": "faixa_consumo",
+    "limite_kwh": 100,
+    "descricao": "Economias residenciais com consumo mensal igual ou inferior a 100 kWh",
+    "base_legal": "Art. 5º da Lei 8.468/2002",
+    "fonte_url": "https://prefeitura.pbh.gov.br/fazenda/tributos/taxas"
+   }
+  ],
+  "observacoes": "CCIP calculada por percentual sobre a TCIP (Tarifa Convencional de Iluminação Pública = 1,0909 x tarifa B4a Iluminação Pública). Cobrança mensal na fatura da CEMIG para imóveis edificados; anual no IPTU para imóveis sem medidor."
  },
  {
   "cod_ibge": "1302603",
@@ -3473,20 +3547,258 @@
   "distribuidoras": [
    "ENEL RJ"
   ],
-  "status": "nao_encontrado",
-  "mecanismo": "desconhecido",
-  "exercicio": null,
-  "tabelas": null,
-  "base_legal": [],
-  "fontes": [],
+  "status": "completo",
+  "mecanismo": "valor_fixo",
+  "exercicio": 2020,
+  "tabelas": {
+   "rural": [
+    {
+     "faixa_kwh": {
+      "min": 0,
+      "max": 100
+     },
+     "valor": 7.72,
+     "unidade": "BRL"
+    },
+    {
+     "faixa_kwh": {
+      "min": 101,
+      "max": 200
+     },
+     "valor": 12.86,
+     "unidade": "BRL"
+    },
+    {
+     "faixa_kwh": {
+      "min": 201,
+      "max": 300
+     },
+     "valor": 14.7,
+     "unidade": "BRL"
+    },
+    {
+     "faixa_kwh": {
+      "min": 301,
+      "max": 500
+     },
+     "valor": 16.54,
+     "unidade": "BRL"
+    },
+    {
+     "faixa_kwh": {
+      "min": 501,
+      "max": null
+     },
+     "valor": 17.27,
+     "unidade": "BRL"
+    }
+   ],
+   "residencial": [
+    {
+     "faixa_kwh": {
+      "min": 0,
+      "max": 100
+     },
+     "valor": 7.72,
+     "unidade": "BRL"
+    },
+    {
+     "faixa_kwh": {
+      "min": 101,
+      "max": 200
+     },
+     "valor": 12.86,
+     "unidade": "BRL"
+    },
+    {
+     "faixa_kwh": {
+      "min": 201,
+      "max": 300
+     },
+     "valor": 14.7,
+     "unidade": "BRL"
+    },
+    {
+     "faixa_kwh": {
+      "min": 301,
+      "max": 500
+     },
+     "valor": 16.54,
+     "unidade": "BRL"
+    },
+    {
+     "faixa_kwh": {
+      "min": 501,
+      "max": 800
+     },
+     "valor": 17.27,
+     "unidade": "BRL"
+    },
+    {
+     "faixa_kwh": {
+      "min": 801,
+      "max": 1200
+     },
+     "valor": 18.38,
+     "unidade": "BRL"
+    },
+    {
+     "faixa_kwh": {
+      "min": 1201,
+      "max": null
+     },
+     "valor": 20.21,
+     "unidade": "BRL"
+    }
+   ],
+   "comercial_servicos": [
+    {
+     "faixa_kwh": {
+      "min": 0,
+      "max": 100
+     },
+     "valor": 10.66,
+     "unidade": "BRL"
+    },
+    {
+     "faixa_kwh": {
+      "min": 101,
+      "max": 200
+     },
+     "valor": 12.86,
+     "unidade": "BRL"
+    },
+    {
+     "faixa_kwh": {
+      "min": 201,
+      "max": 300
+     },
+     "valor": 14.7,
+     "unidade": "BRL"
+    },
+    {
+     "faixa_kwh": {
+      "min": 301,
+      "max": 500
+     },
+     "valor": 16.54,
+     "unidade": "BRL"
+    },
+    {
+     "faixa_kwh": {
+      "min": 501,
+      "max": 800
+     },
+     "valor": 18.38,
+     "unidade": "BRL"
+    },
+    {
+     "faixa_kwh": {
+      "min": 801,
+      "max": 1200
+     },
+     "valor": 20.21,
+     "unidade": "BRL"
+    },
+    {
+     "faixa_kwh": {
+      "min": 1201,
+      "max": null
+     },
+     "valor": 22.05,
+     "unidade": "BRL"
+    }
+   ],
+   "industrial": [
+    {
+     "faixa_kwh": {
+      "min": 0,
+      "max": 100
+     },
+     "valor": 10.66,
+     "unidade": "BRL"
+    },
+    {
+     "faixa_kwh": {
+      "min": 101,
+      "max": 200
+     },
+     "valor": 12.86,
+     "unidade": "BRL"
+    },
+    {
+     "faixa_kwh": {
+      "min": 201,
+      "max": 300
+     },
+     "valor": 14.7,
+     "unidade": "BRL"
+    },
+    {
+     "faixa_kwh": {
+      "min": 301,
+      "max": 500
+     },
+     "valor": 16.54,
+     "unidade": "BRL"
+    },
+    {
+     "faixa_kwh": {
+      "min": 501,
+      "max": 800
+     },
+     "valor": 18.38,
+     "unidade": "BRL"
+    },
+    {
+     "faixa_kwh": {
+      "min": 801,
+      "max": 1200
+     },
+     "valor": 20.21,
+     "unidade": "BRL"
+    },
+    {
+     "faixa_kwh": {
+      "min": 1201,
+      "max": 2000
+     },
+     "valor": 22.05,
+     "unidade": "BRL"
+    },
+    {
+     "faixa_kwh": {
+      "min": 2001,
+      "max": null
+     },
+     "valor": 23.89,
+     "unidade": "BRL"
+    }
+   ]
+  },
+  "base_legal": [
+   {
+    "norma": "Reajuste da COSIP em vigor desde 01/03/2020 (lei municipal de 2020)",
+    "vigencia": "2020-03-01",
+    "fonte_url": "https://www.saogoncalo.rj.gov.br/prefeitura-realiza-reajuste-de-contribuicao-de-iluminacao-publica/"
+   }
+  ],
+  "fontes": [
+   {
+    "url": "https://www.saogoncalo.rj.gov.br/prefeitura-realiza-reajuste-de-contribuicao-de-iluminacao-publica/",
+    "titulo": "Prefeitura de São Gonçalo — reajuste da COSIP (tabelas por faixa e categoria)",
+    "tipo": "fonte_oficial",
+    "data_coleta": "2026-12-01"
+   }
+  ],
   "atualizado_em": "2026-12-01",
   "proxima_revisao": "2026-12-31",
-  "ressalvas": [],
-  "pendencias": [
-   "Rodada 2: sem tabela localizada"
+  "ressalvas": [
+   "Valores de 2020 — verificar reajustes anuais posteriores na legislação municipal."
   ],
+  "pendencias": [],
   "isencoes": [],
-  "observacoes": ""
+  "observacoes": "Tabelas oficiais por faixa de consumo e categoria (rural, residencial, comercial/serviços, industrial). Reajuste em vigor desde 01/03/2020; conferir se há lei posterior de reajuste anual."
  },
  {
   "cod_ibge": "2211001",
@@ -4052,20 +4364,58 @@
   "distribuidoras": [
    "ELETROPAULO"
   ],
-  "status": "nao_encontrado",
-  "mecanismo": "desconhecido",
-  "exercicio": null,
-  "tabelas": null,
+  "status": "completo",
+  "mecanismo": "percentual_base",
+  "exercicio": 2026,
+  "tabelas": {
+   "residencial": [
+    {
+     "faixa_kwh": {
+      "min": null,
+      "max": null
+     },
+     "valor": 0.00045,
+     "unidade": "PERCENTUAL_BASE",
+     "nota": "0,00045% do custo mensal dos serviços de iluminação pública"
+    }
+   ],
+   "nao_residencial": [
+    {
+     "faixa_kwh": {
+      "min": null,
+      "max": null
+     },
+     "valor": 0.00134,
+     "unidade": "PERCENTUAL_BASE",
+     "nota": "0,00134% do custo mensal (demais usos)"
+    }
+   ]
+  },
   "base_legal": [],
-  "fontes": [],
+  "fontes": [
+   {
+    "url": "http://www4.cmsandre.sp.gov.br:9000/normas/8793",
+    "titulo": "Lei nº 8.467/2002 — institui a CIP (texto atualizado até a Lei nº 10.952/2026) — Câmara Municipal de Santo André",
+    "tipo": "fonte_oficial",
+    "data_coleta": "2026-12-01"
+   }
+  ],
   "atualizado_em": "2026-12-01",
   "proxima_revisao": "2026-12-31",
-  "ressalvas": [],
-  "pendencias": [
-   "Rodada 2: sem tabela localizada"
+  "ressalvas": [
+   "A base é o custo mensal rateado — o valor em reais varia a cada mês, sem mudança de alíquota."
   ],
-  "isencoes": [],
-  "observacoes": ""
+  "pendencias": [],
+  "isencoes": [
+   {
+    "tipo": "criterio_decreto",
+    "limite_kwh": null,
+    "descricao": "Contribuintes classificados de baixo consumo, segundo critérios definidos por decreto do Executivo",
+    "base_legal": "Art. 6º da Lei 8.467/2002",
+    "fonte_url": "http://www4.cmsandre.sp.gov.br:9000/normas/8793"
+   }
+  ],
+  "observacoes": "CIP calculada por alíquota sobre o custo mensal dos serviços de iluminação pública lançado na fatura pela distribuidora (art. 4º da Lei 8.467/2002); cobrança na fatura de energia elétrica."
  },
  {
   "cod_ibge": "3534401",
